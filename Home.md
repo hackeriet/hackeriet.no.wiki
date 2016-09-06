@@ -1,1 +1,1 @@
-Welcome to the hackeriet.no wiki!
+Wiki-data redda fra redmine.
