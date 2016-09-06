@@ -2,15 +2,20 @@
 
 ## network list
 ### vlan2 | 10.10.2.1/24 | no ipv6 | kontor | star |
+
 ### vlan3 | 10.10.3.1/24 |2a02:ed06:3::1/64 | wired,hackeriet | routed at star
+
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
 | 10.10.3.20 | no ipv6 | dc\-ap1 | access point, possibly physically on vlan130. hackeriet / hackeriet mgmt pw. |
 | 10.10.3.21 | 2001:16d8:eee2:3::21 | razor.hackeriet.no | (SDR station) |
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 | on dhcpv4 | autoconf ipv6 (in DNS) | humladoor.hackeriet.no | |
+
 ### vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania | star |
+
 ### vlan23 | 10.0.23.0/24 | 2a02:ed06:23::1/64 | mgmt | hole\-sw |
+
 | 10.0.23.1 | no | hole\-sw (lo0) | Cisco 3560 | server rack |
 | 10.0.23.3 | no | hackeriet\-sw | (Catalyst 2960G) nettlaug@ / hauspw. replaces "hsw6" |
 | 10.0.23.5 | no | haus\-core\-sw | (Catalyst 2960G) nettlaug@, hauspw. in the basement. |
@@ -24,7 +29,9 @@
 
 ### vlan24 | 10.0.24.0/24 | 2a02:ed06:24::1/64 | mgmt,nettlaug | hole\-sw |
 ### vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | hole\-sw |
+
 ### vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole\-sw |
+
 | 185.35.202.196 | 2a02:ed06::196 | plague.hackeriet.no (lafa) |
 | 185.35.202.198 | 2a02:ed06::198 | wasp.hackeriet.no (lasse) |
 | 185.35.202.200 | 2a02:ed06::200 | tepewqukumatz.hackeriet.no (huayra) |
@@ -44,7 +51,7 @@
 ## Configuration examples
 
 For /etc/network/interfaces:
-<pre>
+```
 iface eth0 inet static
   address 185.35.202.XXX
   netmask 255.255.255.192
@@ -55,21 +62,18 @@ iface eth0 inet6 static
         address 2a02:ed06::XXX
         netmask 64
         gateway 2a02:ed06::1
-
-</pre>
-
+```
 
 
 Fiber connection dump:
-<pre>
+```
 Nett: 185.35.202.192/26
 Linknett: 185.35.202.72/30 .73 Blix .74 Hackeriet
 Linknett: 2a02:20c8:3460::/126 ::1 Blix ::2 Hackeriet
 Nett: 2a02:ed06::/32
-
 nameserver 91.205.184.10
 nameserver 91.205.187.202
-</pre>
+```
 
 ## Linknett
 
