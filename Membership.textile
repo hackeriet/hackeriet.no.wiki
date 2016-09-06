@@ -1,7 +1,6 @@
-----
-50¤h1. Hackeriet membership
+h1. Hackeriet membership
 
-Hackeriet is a members\-owned non\-profit association. Members have a hand in the running of the organisation as well as 24/7 access to the space.
+Hackeriet is a members-owned non-profit association. Members have a hand in the running of the organisation as well as 24/7 access to the space.
 
 Membership is paid monthly by standing order. We ask that you pay what you think the space is worth to you. Running an organisation like this in Oslo isn't cheap, so please be as generous as you can. The space requires our members to contribute an average subscription of kr250/month to survive. For students, retirees or low income members the minimum subscription is kr 100/month.
 
@@ -16,7 +15,7 @@ If you can, keep our accountant sane (slash happy) and pay your membership aroun
 
 Avoid the hassle of monthly payments and get a discount by paying a yearly membership fee. 
 
-Supporting membership is for those who wish to support Hackeriets activities financially. We can provide invoices for supporting members upon request. Contact finance \- AT \- hackeriet.no
+Supporting membership is for those who wish to support Hackeriets activities financially. We can provide invoices for supporting members upon request. Contact finance - AT - hackeriet.no
 
 h2. Who can be a member?
 
@@ -60,16 +59,4 @@ You need two keys:
 
 We produce our own keycards, but need to order the Haus keys. 
 
-Email styret \- at \- hackeriet.no and request a key, and we will order one for you. There is a 400kr deposit for keys, deposit is paid by bank transfer to Hackeriets main account (see [[Money]]).----
-51¤h1. Stuff we want (or even need)
-
-
-Hackeriet lives out of member participation. If you can help us out with any of the following stuff, we're in your debt forever. :D
-
-* a microwave oven. (2013\-11\-12)
-* moccamaster / coffee maker (2013\-11\-12)
-* some flourescent light fixtures. (2013\-11\-12)
-* office chairs. (2013\-11\-12)
-* living room coffee table. (2013\-11\-12)
-* 2x computer speaker sets. (2013\-12\-09)
-
+Email styret - at - hackeriet.no and request a key, and we will order one for you. There is a 400kr deposit for keys, deposit is paid by bank transfer to Hackeriets main account (see [[Money]]).
