@@ -1,0 +1,19 @@
+# you need to share passwords for hackeriet services you have set up----
+65¤h1. IRC
+
+Sometimes it feels like everyone in the room is having a conversation you're not apart of, it might just be they are. 
+
+We have an active IRC channel. If you don't have any experience using it someone at the space will be happy to help set up a linux shell with a running client.
+
+h2. Quick and dirty solution
+
+Use the web chat. Mind that IRC is not, or we're not using IRC as if it is, real time. It might take hours for someone to react to your question. 
+
+http://webchat.freenode.net/?channels=%23oslohackerspace
+
+h2. Connection details
+
+Server: chat.freenode.org 
+Port: 6667,  6697 (SSL)
+Channel: #oslohackerspace
+

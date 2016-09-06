@@ -1,0 +1,33 @@
+* "Design patterns":https://wiki.hackerspaces.org/Design_Patterns on hackerspace organizations.----
+9¤h1. System Door Lock
+
+System Design Objectives:
+
+tamper and sabotage resist.
+cheaply, easily sourced and quickly interchangable parts.
+semi\-decentralized. network attached.
+
+h2. Overview:
+
+Raspberry PI's with raspberian + relays + strike locks + rfid readers +
+
+(vastly overdimentioned, but practical and economical)
+
+[[Specification]]
+
+
+h2. Status:
+
+PI operates relay and opens/locks the strike lock through gpio and shell scripts, opening the Humla door.
+Designs are in motion to expand this to the outer perimiter of the Haus.
+
+h2. Documentation:
+
+[[HowtoAdd|How to add a key to the door system]]
+[[HowtoRestart|How to restart the door system]]
+[[Construction]]
+
+h2. Further work:
+
+http://dx.com/p/contactless\-smart\-id\-card\-reader\-black\-143889
+http://www.seeedstudio.com/wiki/index.php?title=13.56Mhz_RFID_module_\-_IOS/IEC_14443_type_

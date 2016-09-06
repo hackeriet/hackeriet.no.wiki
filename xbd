@@ -1,0 +1,79 @@
+These switches ssh as well as a cisco rj45 serial interface for configuration.----
+37¤h1. Troubleshooting Network problems
+
+The documentation is never current, but can only get more up to date as you get closer to the problem. Check the configuration on the firewall.
+
+* /etc/network/interfaces
+* /etc/hosts
+* /etc/dnsmasq.conf
+* /etc/rc.firewall
+* /root/ADSL.txt
+* /root/switch_map_haus
+* [[switch]] configs on core, trunk, shoo and bord
+
+h2. Common problems
+
+Except for poor network performance, the Haus mostly suffers from power outages and user error.
+
+h3. Poor network performance
+
+The firewall script employs outbound QoS to provide fair service to all by throttling some service and blocking others from consuming bandwidth. This is called the Wunder Shaper. However, before fiddling with the script check:
+
+* the ISP might be throttling the connection due to an unpaid bill
+* tools like iptraf and tcpdump on the firewall to see what's consuming bandwidth
+* it might be a DoS, spam or virus on the network (which have happened before)
+* the physical limitations! Too many people using spotify and youtube on a single 18Mbit DSL link means *noone* can have good service.
+* your comprehension of traffic shaping on Linux!
+
+h3. ADSL router hang
+
+This is not so common, actually! But very often some misinformed person will try to reset the DSL router to get the Haus back online. This has caused problems before, but the people who do this enjoy privileges in the Haus. If anyone does this, find them and politely explain to them never to do this.
+
+Sometimes it might be necessary to power cycle the DSL router, but it should never be neccessary to reset it!
+
+h3. Power
+
+h4. Power outage
+
+Because the switch in Humla is so important, if the circut breaks in Humla a big part of the Haus will be offline. Check the circuit breaker at Humla.
+
+Check the fuses in the basement, or wait till the power comes back on. Then check for damaged equipment. If a switch isn't responding, check the cable first, then power cycle the switch.
+
+h4. Power spikes
+
+Sometimes a power spike won't take the Haus offline, but a powerspike will cause a switch failure. If a switch isn't responding, check the cable first, then power cycle the switch.
+
+h3. Rouge DHCP servers
+
+If someone plugs an WLAN router into the network with its LAN port, that network will suffer loss of connectivity as this WLAN router becomes a [rogue DHCP server].
+
+h4. Finding rogue APs
+
+To find the rogue AP, start from star. 
+
+# Use 'tcpdump \-nvl \-i eth1.10 arp or dhcp' and look for 192.168.1.1 addresses giving out DHCP leases. It may be a different address, but it won't be the 10.10.x.x\-ranges that star gives out. Substitute eth1.10 for the network that is having a problem.
+# Then, arping 192.168.1.1 \-I eth1.10 You should see replies from an address that should not exist on our network. Write down the MAC address. This is what you are looking for.
+# While keeping the ping going, pull a single cable out of the core switch.  Start with port 3 and work your way upward. If the arping is still listing new replies, plug the cable back in and try the next one.
+# If the arping is no longer responding, this is the cable you need to follow. Plug the cable back in its port and find the other end of this cable.
+# In the case the other end is a switch, repeat steps 3 and 4. Otherwise, the cable must lead to the AP or person responsible. Disable the AP.
+
+h4. Isolating rogue APs
+
+If you don't have the time to go tracing cables, rogue DHCP servers can be isolated on their own VLANs. Find the port on the switch that has the rogue DHCP server. Either it's a trunk port, in which case go to the next switch, otherwise put this port on its own VLAN, for instance the "isolation net" which is VLAN 42.
+
+h4. Killing rogue APs
+
+Sometimes the fastest way to fix the problem is wireless. Connect to the rogue AP and access its admin page. Use the default password, or hack it. Now disable DHCP and bridge the WAN and LAN interfaces. This way, the AP will be providing internet without interfering with the network.
+
+h3. Flooding
+
+There shouldn't be anymore floodings, but in the good old days, if it rained really really hard some drainage would back up and the basement would flood, knocking out circuit breakers, destroying equipment and making a whole big mess.
+
+The most efficient way to fix the problem is:
+
+* get Alexis to help you. Get more people. The More, the Merrier.
+* get an industrial vacuum cleaner (the Haus has one in Alexi's workshop)
+* suck up the water, empty the vacuum cleaner into a bucket, rinse, repeat.
+* get a drill\-driven water\-pump and some garden hose. Suck the water out of the server room.
+* suck out the rest of the water with the vacuum cleaner.
+
