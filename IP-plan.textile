@@ -1,10 +1,10 @@
-h1. IP Plan
+# IP Plan
 
-h2. network list
+## network list
 
-h4. vlan2 | 10.10.2.1/24 | no ipv6 | kontor | star |
+### vlan2 | 10.10.2.1/24 | no ipv6 | kontor | star |
 
-h4. vlan3 | 10.10.3.1/24 |2a02:ed06:3::1/64 | wired,hackeriet | routed at star
+### vlan3 | 10.10.3.1/24 |2a02:ed06:3::1/64 | wired,hackeriet | routed at star
 
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
@@ -13,9 +13,9 @@ h4. vlan3 | 10.10.3.1/24 |2a02:ed06:3::1/64 | wired,hackeriet | routed at star
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 | on dhcpv4 | autoconf ipv6 (in DNS) | humladoor.hackeriet.no | |
 
-h4. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania | star |
+### vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania | star |
 
-h4. vlan23 | 10.0.23.0/24 | 2a02:ed06:23::1/64 | mgmt | hole\-sw |
+### vlan23 | 10.0.23.0/24 | 2a02:ed06:23::1/64 | mgmt | hole\-sw |
 | 10.0.23.1 | no | hole\-sw (lo0) | Cisco 3560 | server rack |
 | 10.0.23.3 | no | hackeriet\-sw | (Catalyst 2960G) nettlaug@ / hauspw. replaces "hsw6" |
 | 10.0.23.5 | no | haus\-core\-sw | (Catalyst 2960G) nettlaug@, hauspw. in the basement. |
@@ -27,11 +27,11 @@ h4. vlan23 | 10.0.23.0/24 | 2a02:ed06:23::1/64 | mgmt | hole\-sw |
 | 10.0.23.12 | ? | unconfigured. apc power distribution unit. admin / hackeriet mgmt pw. |
 | 10.0.23.13 | ? | hackeriet\-ap1. (tidl. humla1130ap\-1) | admin / hackeriet mgmt pw. |
 
-h4. vlan24 | 10.0.24.0/24 | 2a02:ed06:24::1/64 | mgmt,nettlaug | hole\-sw |
+### vlan24 | 10.0.24.0/24 | 2a02:ed06:24::1/64 | mgmt,nettlaug | hole\-sw |
 
-h4. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | hole\-sw |
+### vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | hole\-sw |
 
-h4. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole\-sw |
+### vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole\-sw |
 
 | 185.35.202.196 | 2a02:ed06::196 | plague.hackeriet.no (lafa) |
 | 185.35.202.198 | 2a02:ed06::198 | wasp.hackeriet.no (lasse) |
@@ -49,7 +49,7 @@ h4. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole\-sw |
 | 185.35.202.240/28 | | exterior NAT and VPN network \- less the dhcp below |
 | 185.35.202.252 \- 185.35.202.254 | | dhcp\-range, only for installation. |
 
-h2. Configuration examples
+## Configuration examples
 
 For /etc/network/interfaces:
 <pre>
@@ -79,7 +79,7 @@ nameserver 91.205.184.10
 nameserver 91.205.187.202
 </pre>
 
-h2. Linknett
+## Linknett
 
 2a02:ed06:1000::/48 \- link networks, use ::1/126 and ::2/126.  vlan2100 | 10.0.127.4/30 | no ipv6 | link,star,hole\-sw | \- |
 
