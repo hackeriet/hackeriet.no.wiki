@@ -2,7 +2,7 @@ h1. Hackeriet membership
 
 Hackeriet is a members-owned non-profit association. Members have a hand in the running of the organisation as well as 24/7 access to the space.
 
-Membership is paid monthly by standing order. We ask that you pay what you think the space is worth to you. Running an organisation like this in Oslo isn't cheap, so please be as generous as you can. The space requires our members to contribute an average subscription of kr250/month to survive. For students, retirees or low income members the minimum subscription is kr 100/month.
+Membership is paid monthly by standing order. We ask that you pay what you think the space is worth to you. Running an organisation like this in Oslo isn't cheap, so please be as generous as you can. The space requires our members to contribute an average subscription of kr250/month to survive. For students, retirees or low income members the minimum subscription is kr 150/month.
 
 h2. Membership dues
 
@@ -10,12 +10,11 @@ h2. Membership dues
 * Students : 150kr monthly / 1650kr yearly
 * Sponsorship membership: as much as you wish. Our suggestion: 500kr monthly / 5500kr yearly
 
-Pay by bank transfer to account number: 1254.05.75124. 
-If you can, keep our accountant sane (slash happy) and pay your membership around the 1st of the month.
+Pay by bank transfer to account number: 1254.05.75124. Mark the transaction with your name or username. 
 
-Avoid the hassle of monthly payments and get a discount by paying a yearly membership fee. 
+If you pay for the whole year you can subtract one month as rebate.
 
-Supporting membership is for those who wish to support Hackeriets activities financially. We can provide invoices for supporting members upon request. Contact finance - AT - hackeriet.no
+Supporting membership is for those who wish to support Hackeriet's activities financially. We can provide invoices for supporting members upon request. Contact finance - AT - hackeriet.no.
 
 h2. Who can be a member?
 
@@ -25,7 +24,7 @@ h2. What to do as a new member?
 
 * come to a talk, a workshop, a meeting
 * hold a talk, tell us something fun
-* send a mail on the mailinglist, introduce yourself and what you're interested in
+* send a mail on the mailing list, introduce yourself and what you're interested in
 * get a membership card
 * interact with the [[vending machine]]
 * get access to the [[BBS]]
