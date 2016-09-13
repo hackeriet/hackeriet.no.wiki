@@ -8,7 +8,7 @@ wired,hackeriet | routed at star.
 
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
-| 10.10.3.20 | no ipv6 | dc\-ap1 | access point, possibly physically on vlan130. hackeriet / hackeriet mgmt pw. |
+| 10.10.3.20 | no ipv6 | dc-ap1 | access point, possibly physically on vlan130. hackeriet / hackeriet mgmt pw. |
 | 10.10.3.21 | 2001:16d8:eee2:3::21 | razor.hackeriet.no | (SDR station) |
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 | on dhcpv4 | autoconf ipv6 (in DNS) | humladoor.hackeriet.no | |
