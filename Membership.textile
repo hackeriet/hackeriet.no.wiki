@@ -54,8 +54,8 @@ You need two keys:
 
 * a key card, which opens the space itself, and
 
-* a Haus key, which opens many doors at Hausmania, including the front door (at least until we build more keycard stations).
+* a Hausmania key, which opens many doors at Hausmania, including the front door (at least until we build more keycard stations).
 
-We produce our own keycards, but need to order the Haus keys. 
+We produce our own keycards, but need to order the Hausmania keys. 
 
 Email styret - at - hackeriet.no and request a key, and we will order one for you. There is a 400kr deposit for keys, deposit is paid by bank transfer to Hackeriets main account (see [[Money]]).
