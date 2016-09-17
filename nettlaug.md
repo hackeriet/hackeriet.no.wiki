@@ -1,0 +1,8 @@
+Nettlauget er en undergruppe av Hackeriet som tilbyr medlemmene å ha sin egen datamaskin/server
+stående i Hackeriets serverrom.
+
+Per September 2016 koster det kr 350,- per måned å ha en server stående. Da får man rackplass, en (global) IPv4-adresse og delt tilgang på nettforbindelsen vår. Om du bare vil ha en pi stående, koster det 50 kr/mnd. Man må være med i Hackeriet for å bli med i nettlauget.
+
+Nettlauget er ansvarlig for internettforbindelsen til Hackeriet, Hausmania og H40. Vi driver svitsjer, routere og slikt.
+
+Short english version: Nettlauget is a subgroup within Hackeriet that provide server hosting for participating members. We also run the network, manage ethernet switches, routers and such.
