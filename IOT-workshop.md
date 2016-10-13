@@ -8,6 +8,7 @@ IOOOTT????
 * influxdb visualisering
 * Dørsensor
 * Døråpninger
+* ZMQ<>MQTT
 
 ### ESP-ting
 * TCP/MQTT-utgangspunkt
