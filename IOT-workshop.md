@@ -17,3 +17,4 @@ IOOOTT????
 * esp8266 dørsensor
 * trykksensor
 * lys
+* outputs av noe slag? motor?
