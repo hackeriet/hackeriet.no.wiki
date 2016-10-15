@@ -6,8 +6,8 @@ IOOOTT????
 * [x] Chromecast -> ZMQ 
 * [ ] ZMQ->influxdb
 * [ ] influxdb visualisering
-* [ ] Dørsensor
-* [ ] Døråpninger
+* [x] Dørsensor
+* [ ] Døråpninger med kort
 * [ ] Brusevents
 * [ ] ZMQ<>MQTT
 
