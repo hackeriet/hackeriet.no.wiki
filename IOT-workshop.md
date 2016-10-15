@@ -3,15 +3,16 @@ IOOOTT????
 ## Forberede
 
 ### Hackerietting
-* Chromecast -> ZMQ
-* ZMQ->influxdb
-* influxdb visualisering
-* Dørsensor
-* Døråpninger
-* ZMQ<>MQTT
+* [x] Chromecast -> ZMQ 
+* [ ] ZMQ->influxdb
+* [ ] influxdb visualisering
+* [ ] Dørsensor
+* [ ] Døråpninger
+* [ ] Brusevents
+* [ ] ZMQ<>MQTT
 
 ### ESP-ting
-* TCP/MQTT-utgangspunkt
+* [ ] TCP/MQTT-utgangspunkt
 
 ## Lage
 * esp8266 PIR
