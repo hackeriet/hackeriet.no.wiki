@@ -26,6 +26,7 @@ h2. What we would like
 * stage equipment (microphones, backline, DI\-boxes etc)
 * networking gear \- routers, switches, network cards etc.
 * a working UPS with some battery life
+* cooling equipment
 
 In addition, we will take donations for any interesting or useful tools or hardware, but in practice "nice to have"\-stuff without a project isn't, while people who bring stuff with they intend on making a project out of are most welcome, 
 
