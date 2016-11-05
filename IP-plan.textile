@@ -95,5 +95,5 @@ nameserver 91.205.187.202
 2a02:ed06:1000::/48 - link networks, use ::1/126 and ::2/126.  
 
 vlan2100 | 10.0.127.4/30 | no ipv6 | link,star,hole-sw | - |
-vlan2101 | 10.0.127.8/30 | no ipv6 | link,hole-sw,pit-sw | - |
+vlan2101 | 10.0.127.16/30 | no ipv6 | link,hole-sw,pit-sw | - |
 
