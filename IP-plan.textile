@@ -68,15 +68,15 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
 For /etc/network/interfaces:
 ```
 iface eth0 inet static
-  address 185.35.202.XXX
-  netmask 255.255.255.192
-  gateway 185.35.202.193
-  dns\-nameserver 91.205.184.10 91.205.187.202
+    address 185.35.202.XXX
+    netmask 255.255.255.192
+    gateway 185.35.202.193
+    dns-nameserver 91.205.184.10 91.205.187.202 2001:4860:4860:0:0:0:0:8888
 
 iface eth0 inet6 static
-        address 2a02:ed06::XXX
-        netmask 64
-        gateway 2a02:ed06::1
+    address 2a02:ed06::XXX
+    netmask 64
+    gateway 2a02:ed06::1
 ```
 
 
