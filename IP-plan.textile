@@ -68,11 +68,13 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
 
 
 h3. vlan230 | 10.0.230.0/24 | 2a02:ed06:230:/64 | mgmt,hackeriet | hole-sw |
+
 | 10.0.120.10 | - | hp pdu (needs to be renumbered)|
 
 vlan230 is the IPMI/BMC network.
 
-## Configuration examples
+
+h2. Configuration examples
 
 For /etc/network/interfaces:
 ```
@@ -99,7 +101,7 @@ nameserver 91.205.184.10
 nameserver 91.205.187.202
 ```
 
-## Linknett
+h2. Linknett
 
 2a02:ed06:1000::/48 - link networks, use ::1/126 and ::2/126.  
 
