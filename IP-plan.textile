@@ -73,6 +73,10 @@ h3. vlan230 | 10.0.230.0/24 | 2a02:ed06:230:/64 | mgmt,hackeriet | hole-sw |
 
 vlan230 is the IPMI/BMC network.
 
+h3. vlan200 | NAT64 IPv6 only | 2a02:ed06:200::/96 | nat64,hackeriet | routed at nat64.hackeriet.no |
+
+
+
 
 h2. Configuration examples
 
