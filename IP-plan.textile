@@ -51,7 +51,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
 | 185.35.202.203 | 2a02:ed06::203 | tone.hackeriet.no (capitol) |
 | 185.35.202.204 | 2a02:ed06::204 | tone2.hackeriet.no (capitol) |
 | 185.35.202.205 | 2a02:ed06::205 | cereal.hackeriet.no (comotion) |
-| 185.35.202.206 | 2a02:ed06::206 | ledig |
+| 185.35.202.206 | 2a02:ed06::206 | wireguard.hackeriet.no (test, lasse) |
 | 185.35.202.207 | 2a02:ed06::207 | ns1.hackeriet.no (sjn) |
 | 185.35.202.208 | 2a02:ed06::208 | foo.hackeriet.no (sjn) |
 | 185.35.202.209 | 2a02:ed06::209 | henrik.hackeriet.no (capitol) |
