@@ -1,5 +1,3 @@
-#Förslag på förbättrad kyla i källaren
-
 ##Förslag 1:
 
 Abstrakt: Dra in kall luft från fönstret
