@@ -36,6 +36,8 @@ routed at: hole-sw
 | 10.0.23.12 | ? | unconfigured. apc power distribution unit. admin / hackeriet mgmt pw. |
 | 10.0.23.13 | ? | hackeriet-ap1. (tidl. humla1130ap\-1) | admin / hackeriet mgmt pw. |
 | 10.0.23.14 | no | pit-sw | Cisco 3560E nettlaug / hackeriet mgmt pw. |
+| 10.0.23.15 | no | brocade-sw | testsvitsj |
+
 
 h3. vlan24 | 10.0.24.0/24 | 2a02:ed06:24::1/64 | mgmt,nettlaug | hole-sw |
 h3. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | hole-sw |
