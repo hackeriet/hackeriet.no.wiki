@@ -12,7 +12,7 @@ h2. Membership dues
 
 Pay by bank transfer to account number: 1254.05.75124. Mark the transaction with your name.
 
-If you pay for the whole year you can subtract one month as rebate.
+If you pay for a whole year you can subtract one month as rebate.
 
 Supporting membership is for those who wish to support Hackeriet's activities financially. We can provide invoices for supporting members upon request. Contact finance - AT - hackeriet.no.
 
@@ -27,7 +27,7 @@ h2. What to do as a new member?
 * send a mail on the mailing list, introduce yourself and what you're interested in
 * get a membership card
 * interact with the [[vending machine]]
-* put your own server/pi onlinue in the [[nettlaug]] server room.
+* put your own server/pi online in the [[nettlaug]] server room.
 * hang out on #oslohackerspace or matrix.
 * work on projects together
 * host a workshop
@@ -36,9 +36,9 @@ h3. What do I get for the fee / What is my membership fee used for?
 
 Hackeriet exists for us to pool our resources, exchange experiences, let us teach and learn, share equipment and offer us a physical place to do this. To achieve this, we need funding.
 
-The membership fee is our primary source of funding and is currently used to pay rent, fund workshops and buy equipment that you the members find useful at a hackerspace.
+The membership fee is our primary source of funding and is currently used to pay rent, fund workshops and buy equipment that the members find useful at a hackerspace.
 
-While we urge you to become a full member, we don't require you to have one in order to visit us.
+While we urge you to become a full member, we don't require you to be one in order to visit us.
 
 h3. Full members get
 
@@ -53,7 +53,7 @@ You need two keys:
 
 * a key card, which opens the space itself, and
 
-* a Hausmania key, which opens many doors at Hausmania, including the front door (at least until we build more keycard stations).
+* a Hausmania key, which opens many doors at Hausmania, including the front door (at least until we/you build more keycard stations).
 
 We produce our own keycards, but need to order the Hausmania keys. 
 
