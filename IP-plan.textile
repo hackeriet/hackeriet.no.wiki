@@ -4,9 +4,7 @@ h3. vlan2 | 10.10.2.1/24 | no ipv6 | hausmania,adm | BROKEN, no router! |
 
 Previously called "kontor", repurposed for anything official/non-tenant business of Hausmania.
 
-h3. vlan3 (10.10.3.1/24 | 2a02:ed06:3::1/64)
-
-wired,hackeriet | routed at star.
+h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | star |
 
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
@@ -15,9 +13,10 @@ wired,hackeriet | routed at star.
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 | on dhcpv4 | autoconf ipv6 (in DNS) | humladoor.hackeriet.no | |
 
-h3. vlan10 (10.10.10.1/24 | 2a02:ed06:10::1/64)
+h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | star |
 
-hausmania | star
+The wired network used by Hausmania tenants. Sometimes available over Wifi as well.
+
 
 h3. vlan23 (10.0.23.0/24 | 2a02:ed06:23::1/64)
 
