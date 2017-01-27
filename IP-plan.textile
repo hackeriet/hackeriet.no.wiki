@@ -18,10 +18,9 @@ h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | star |
 The wired network used by Hausmania tenants. Sometimes available over Wifi as well.
 
 
-h3. vlan23 (10.0.23.0/24 | 2a02:ed06:23::1/64)
+h3. vlan23 | 10.0.23.1/24 | 2a02:ed06:23::1/64 | mgmt | pit-sw |
 
-name: mgmt
-routed at: hole-sw
+This network is used for management of infrastructure like switches, routers and similar. No bmc/ipmi hosts, those live on vlan 230 below.
 
 | 10.0.23.1 | no | hole-sw (lo0) | Cisco 3560 | server rack |
 | 10.0.23.3 | no | hackeriet-sw | (Catalyst 2960G) nettlaug@ / hauspw. replaces "hsw6" |
