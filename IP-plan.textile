@@ -70,20 +70,20 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
 | | 2a02:ed06::2039 | backup.hackeriet.no (capitol) |
 | | 2a02:ed06:8::1 | k8s01.hackeriet.no (capitol) |
 
+h3. vlan150 | 10.0.150.0/24 | 2a02:ed06:150:/64 | int,kubernetes | pit-sw |
+
+Unrouted internal network for Kubernetes. DHCP server on pit-sw.
 
 h3. vlan200 | NAT64 IPv6 only | 2a02:ed06:212::/96 | nat64,hackeriet | routed at babel.hackeriet.no |
 
 babel.hackeriet.no runs a NAT64 and DNS64 service. Clients on this vlan needing IPv4 get NAT64 access, and IPv6 access is routed normally by babel.
 
-h3. vlan230 | 10.0.230.0/24 | 2a02:ed06:230:/64 | mgmt,hackeriet | hole-sw |
+h3. vlan230 | 10.0.230.0/24 | 2a02:ed06:230:/64 | mgmt,hackeriet | pit-sw |
 
 | 10.0.120.10 | - | hp pdu (needs to be renumbered)|
 
 vlan230 is the IPMI/BMC network.
 
-h3. vlan150 | 10.0.150.0/24 | 2a02:ed06:150:/64 | int,kubernetes | pit-sw |
-
-Unrouted internal network for Kubernetes. DHCP server on pit-sw.
 
 
 h2. Configuration examples
