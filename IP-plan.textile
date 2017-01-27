@@ -1,9 +1,8 @@
 This is the authoritative list of how/what is using the IPv4-adresses we routed to us. 
 
+h3. vlan2 | 10.10.2.1/24 | no ipv6 | hausmania,adm | BROKEN, no router! |
 
-h3. vlan2
-
-10.10.2.1/24, no ipv6, kontor, star
+Previously called "kontor", repurposed for anything official/non-tenant business of Hausmania.
 
 h3. vlan3 (10.10.3.1/24 | 2a02:ed06:3::1/64)
 
