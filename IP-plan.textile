@@ -119,6 +119,6 @@ h2. Linknett
 
 2a02:ed06:1000::/48 - link networks, use ::1/126 and ::2/126.  
 
-| vlan2100 | 10.0.127.4/30 | no ipv6 | link,star,hole-sw | - |
+| - | 10.0.127.12/30 | 2A02:ED06:1000:1::1/64 | link,hole-sw,star | - |
 | vlan2101 | 10.0.127.16/30 | no ipv6 | link,hole-sw,pit-sw | - |
 
