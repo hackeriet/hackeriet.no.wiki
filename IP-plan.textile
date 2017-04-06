@@ -68,7 +68,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
 | 185.35.202.223 | 2a02:ed06::223 | host002.hackeriet.no (capitol) |
 | 185.35.202.224 | 2a02:ed06::224 | matrix.hackeriet.no (krav) |
 | 185.35.202.225 | 2a02:ed06::225 | forum.hausmania.org |
-| 185.35.202.226 | 2a02:ed06::b1ac:b10c | (rediger.)hausmania.org | 
+| 185.35.202.226 | 2a02:ed06::b1ac:b10c | (rediger.)hausmania.org |
 | 185.35.202.240/28 | | exterior NAT and VPN network - less the dhcp below |
 | 185.35.202.252 - 185.35.202.254 | | dhcp-range, only for installation. |
 | | 2a02:ed06::2039 | backup.hackeriet.no (capitol) |
