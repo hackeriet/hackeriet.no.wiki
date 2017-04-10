@@ -1,5 +1,4 @@
-* air compressor----
-54Â¤h1. Money
+#Money
 
 Hackeriets kontoer for innskudd.
 
@@ -20,9 +19,9 @@ h2. Places to ask for grants
 
 * Sparebankstiftelsen DNB http://sparebankstiftelsen.no/
 * Frifond http://frifond.no/
-* Kulturrådet http://www.kulturradet.no/kan\-eg\-fa\-stotte
+* KulturrÃ¥det http://www.kulturradet.no/kan\-eg\-fa\-stotte
 * Fritt\-ord http://www.frittord.no/
 * Gjensidigestiftelsen http://www.gjensidigestiftelsen.no/no/sok\-stotte
-* Bydel Grünerløkka https://www.oslo.kommune.no/politikk\-og\-administrasjon/tilskudd\-legater\-og\-stipend/frivillig\-arbeid/frivillighetsmidler\-i\-bydel\-grunerlokka/
+* Bydel GrÃ¼nerlÃ¸kka https://www.oslo.kommune.no/politikk\-og\-administrasjon/tilskudd\-legater\-og\-stipend/frivillig\-arbeid/frivillighetsmidler\-i\-bydel\-grunerlokka/
 * Ideer for livet \- (Skandiabanken) https://skandiabanken.no/ideer\-for\-livet/om\-ideer\-for\-livet1/
 
