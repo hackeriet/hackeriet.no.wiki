@@ -1,4 +1,4 @@
-##Förslag 1:
+## Förslag 1:
 
 Abstrakt: Dra in kall luft från fönstret
 
@@ -8,7 +8,7 @@ Fördelar: Inte så mycket skräp kommer in.
 
 Nackdelar: Inte så effektivt, man kastar bort uppvärm luft.
 
-##Förslag 2:
+## Förslag 2:
 
 Abstrakt: Skicka ut varm luft ut genom fönstret
 
@@ -18,7 +18,7 @@ Fördelar: Effektivare att kyla med kall luft utifrån än varm luft inneifrån.
 
 Nackdelar: Skräp utifrån kommer in.
 
-##Förslag 3:
+## Förslag 3:
 
 Abstrakt: Installera kylning, skicka ut varmluften i gången.
 
