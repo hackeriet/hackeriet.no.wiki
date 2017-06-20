@@ -4,8 +4,8 @@ Følgende nummererte nøkler er delt ut til medlemmene våre
 | 351 | Aevin |
 | 407 | Salve |
 | 408 | Sofia |
-| 409 | ubrukt (står Lina i gamle lista) |
-| 410 | ubrukt (står Eyolv i gamle lista) |
+| 409 | **ubrukt** (men står Lina i gamle lista) |
+| 410 | **ubrukt** (men står Eyolv i gamle lista) |
 | 411 | Stig |
 | 412 | ? (borte, men står som "reserve" i gamle lista) |
 
