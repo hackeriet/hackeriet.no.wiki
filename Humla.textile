@@ -36,8 +36,8 @@ Inspired by the "transnational hacker meeting organized in Pula in 2004":http://
 h3. Political hackers, WHY?
 
 There were almost no other hackers at the time, and using Linux was a political statement in itself. Not really actually :-)
-In Norway you had a quite active demo scene and The Gathering of course. Said that, the hacker community at large was flourishing mostly in connection with radical politics in the rest of Europe, with CCC being probably the most moderate initiative (this fact in itself can give you and idea). There was no place that called itself hackerspace in Oslo in 2005, beside Humla. There were no people calling themselves as "hackers" reclaiming that identity as a positive one, beside people that were politically aware and biased, and used to the practice and think-tank behind political activism: reclaiming space in the city for self development and cultural activities. Like squatters do.
-That was the link between the academic IT community and the activist community: providing technological tools for political and cultural activities, low cost and DIY. 
+In Norway you had a quite active demo scene and The Gathering of course. Said that, the hacker community at large was flourishing mostly in connection with radical politics in the rest of Europe, with CCC being probably the most moderate initiative (this fact in itself can give you and idea). There was no place that called itself hackerspace in Oslo in 2005, beside Humla. There were no people calling themselves as "hackers" reclaiming that identity as a positive one, beside people that were politically aware and biased, and used to the practice and think-tank behind political activism: reclaiming space in the city for self development and cultural activities. Like squatters do, like hausmanians did.
+Hacking was the link and the result of interleaving the academic IT community and the activist community: providing technological tools for political and cultural activities, low cost and DIY. We could not have used Windows, even if we had wanted to. Said that, not many activists liked Linux as a desktop OS... but they certainly tried.
 
 h2. Original Humla Manifesto
 
