@@ -1,0 +1,22 @@
+h1. Contactlist
+
+When the network is down in the cellar, we should send a message or phone people that are dependent on our connectivity.
+Remember that these people are also paying for connectivity, therefore should be regarded as customers, so adjust to this
+well known relationship pattern ;-) 
+In addition, some of these contacts are critical for our wellbeing in the sense that they have a role that enables us to
+operate in a wider sense, so keeping a good tone and a friendly relationship is critical for the whole project.
+Don't act as BOFH.
+
+[[Hausmania]].
+
+<pre>
+Gunnar Frank - styreleder - 472 89 397
+Anne Thomassen - daglig leder - 416 62 671  
+</pre>
+
+[[Vestbredden / H40]]
+
+<pre>
+Dominik - responsible for paying the bills ( speak English to him ) - 936 488 83
+</pre>
+
