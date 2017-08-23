@@ -1,5 +1,4 @@
-I----
-59¤h2. Hackeriet's Code of Conduct and community expectation
+
 
 Be excellent to each other!
 This is a no assholes zone.
@@ -14,7 +13,7 @@ or anywhere else for that matter.
 
 Misunderstandings and undesirable behavior does happen \- when it does; address it as directly, openly and respectfully as possible.
 
-Different people learn differently, and we might not function stand\-alone. We learn in communities. We learn from and with each other. And we�re all doing this together. Share your knowledge.
+Different people learn differently, and we might not function stand\-alone. We learn in communities. We learn from and with each other. And we’re all doing this together. Share your knowledge.
 Different people do things differently. And we should not do things the same way. No way of doing things is better. We can have better or worse results, if tasks are completed.
 Be inclusive, avoid fascism, this is a doocracy. The difference between fascism and doocracy is that in fascism, "you do it my way", while in doocracy "I choose how to do this". Let's do it together, that is often the best choice. 
 Have fun.
