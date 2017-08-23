@@ -8,8 +8,9 @@ In addition, some of these contacts are critical for our wellbeing in the sense 
 operate in the wider sense, so keeping a good tone and a friendly relationship is critical for the whole project.
 Don't act as BOFH.
 
-Note: these people don't read email too often. Don't expect them to. Sometimes is so much better to send an SMS. Specify
-that you are from Hackeriet. Use simple language.
+Note: these people don't read email too often. Don't expect them to. Sometimes is so much better to send an SMS. Specify that you are from Hackeriet. Use simple language.
+
+Ping #oslohackerspace @ freenode with upon incidents - it will acts as war room.
 
 [[Hausmania]].
 
