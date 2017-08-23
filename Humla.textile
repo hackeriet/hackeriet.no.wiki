@@ -63,7 +63,7 @@ Offering a space where is possible to access internet for free, share knowledge,
 
 Providing tools to work with different technologies, servicing other groups in the digital field (organizing the net distribution in Hausmania, providing computers to people who might need them, helping other non\-profit organizations), train hackers, common people, artists or other activists in sensible and cautious use of computers, aid them in getting a decent digital life and help them to self\-help.
 
-Humla defines itself, between the other things, as a Hacklab; that is, in very simple words, a laboratory to promote the developing of hacking skills. To understand what we mean with the term hacking you can check this webpage: http://www.catb.org/~esr/faqs/hacker\-howto.html
+Humla defines itself, between the other things, as a Hacklab; that is, in very simple words, a laboratory to promote the developing of hacking skills. To understand what we mean with the term hacking you can check "this webpage":http://www.catb.org/~esr/faqs/hacker\-howto.html
 
 No type of religious or institutional, party\-political propaganda is allowed in the space, as this is a community which despises hierarchy and authority and who does not identify with any institutionally political entity or organized religious organization or creed. Neither is sexist or racist propaganda, since we condemn discrimination and prejudices of any kind. 
 Neither is nationalistic propaganda, as this is a transnational community not identifying with any specifical national identity or culture. Neither are commercial sponsors or brands, as this is a community who does not approve patents, trade\-marking of intellectual or practical activity, consumerism, and who operates in a non\-profit framework.
