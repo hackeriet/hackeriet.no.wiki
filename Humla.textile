@@ -27,12 +27,16 @@ h3. What about the other groups?
 
 Most other groups used the space as a meeting room and a headquarter for initiatives as seminars and workshops, and parties. One of the must succesful initiative was "Agitatoria", a long cycle of monthly seminars. Humla members applied for funds at different institutions to invite and pay plane tickets to political activists from abroad, so that they could come and hold a presentation about their projects. Hospitality was provided on a private basis.
 
-h4. The 2007 Trans Hack Meeting
+h3. The 2007 Trans Hack Meeting
 
 Inspired by the "transnational hacker meeting organized in Pula in 2004":http://twiki.pula.org/Transhackmeeting/WebHome a new edition was organized in 2007 in Oslo. Hackers from Italy and the Netherlands converged for a 4 days event. Hausmania provided simple lodging in the "himmelrom" at the top floor. 
 
 "Link to the invitation on Indymedia UK":https://www.indymedia.org.uk/en/2007/03/363919.html 
 
+h3. Political hackers, WHY?
+
+There were almost no other hackers at the time, and using Linux was a political statement in itself. Not really actually :-)
+In Norway you had a quite active demo scene and The Gathering of course. Said that, the hacker community at large was flourishing mostly in connection with radical politics in the rest of Europe, with CCC being probably the most moderate initiative (this fact in itself can give you and idea). There was no place that called itself hackerspace in Oslo in 2005, beside Humla. There were no people calling themselves as "hackers" reclaiming that identity as a positive one, beside people that were politically aware and biased, and used to the practice and think-tank behind: reclaiming space in the city for self development and cultural activities. Like squatters do.
 
 h2. Original Humla Manifesto
 
