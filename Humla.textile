@@ -1,10 +1,14 @@
 5Â¤h1. Humla
 
-h2. HUMLA is defunct as of 2015. Please see [[Hackeriet:]].
+h2. HUMLA is defunct as of 2015. Please see [[Hackeriet]].
 
 h2. Preface
 
-Humla was the project preceeding Hackeriet, using the same space, and having some ideas in common with Hackeriet. Regardless of the differences, Hackeriet has originated by the Humla initiative, that identified its new direction in the hackers ( at the time Hackeriet did not have a space or a name ), and invited them to use and later to take over the space. The name "Humla" regularly reappears as a referral to the main room of Hackeriet, and when relating to older hausmaniacs. Humla became a project as early as 2003-4, but got structured into something very concrete in 2005. The connection with the hacker culture has always been there: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The Humla forefathers had been involved in hackerspaces in Amsterdam, Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Autistici.org and Indymedia.org globally. The initiatives that originated at Humla later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no.  
+Humla was the project preceeding Hackeriet, using the same space, and having some ideas in common with Hackeriet. Regardless of the differences, Hackeriet has originated by the Humla initiative, that identified its new direction in the hackers ( at the time Hackeriet did not have a space or a name ), and invited them to use and later to take over the space. The name "Humla" regularly reappears as a referral to the main room of Hackeriet, and when relating to older hausmaniacs. 
+
+h2. Historical Notes
+
+Humla became a project as early as 2003-4, but got structured into something concrete in 2005. The connection with the hacker culture has always been there: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The original Humla members had been involved in hackerspaces in Amsterdam and Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Autistici.org and Indymedia.org. Other members added up from the local radical network in Oslo, coming from other experiences like: Adbusters.no, Spis de Rike filmklubb, Rød Ungdom, Radio Nova, Radiorakel. This ethereogeneous group got to grow and prosper an later fractioned into different initiatives that later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no. And of course, the one and only still using the space, Hackeriet.no 
 
 
 h2. Original Humla Manifesto
