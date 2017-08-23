@@ -23,15 +23,15 @@ h2. Who can be a member?
 h2. What to do as a new member?
 
 * think about a good nickname
-* first, jump on our IRC server, that's where the buzz is ( #oslohackerspace on freenode and matrix )
-* get a membership card and a key to the building. Don't be shy, you should get those ASAP
+* jump on our IRC server, that's where the buzz is ( #oslohackerspace on freenode and matrix ). Consider following up 24/7 in a shell/screen, as level of activity varies.
+* get a membership card and a key to the building. Don't be shy, you should get those ASAP.
 * come and use the space whenever you have time and will, you don't need anyone to do it.
 * put your own server/pi online in the [[nettlaug]] server room.
-* interact with the [[vending machine]]
+* get enough inspiration / hydration as beer and Mate from the [[vending machine]].
 * come in person to tuesdays and saturdays, bring your laptop and whatever else you want to find.
-* hold a talk, tell us something fun
-* host a workshop
-* organize a fundraiser initiative
+* hold a talk, tell us something fun.
+* host a workshop: what did you work on / study in the last period?
+* organize an event of other nature: show a movie, organize a hackaton/CTF, play music on the stage, your call.
 
 h3. What do I get for the fee / What is my membership fee used for?
 
