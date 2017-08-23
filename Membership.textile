@@ -18,19 +18,20 @@ Supporting membership is for those who wish to support Hackeriet's activities fi
 
 h2. Who can be a member?
 
-* anyone with an active interest in hacking
+* anyone with an active interest in hacking - in the wider sense
 
 h2. What to do as a new member?
 
-* come to a talk, a workshop, a meeting
-* hold a talk, tell us something fun
-* send a mail on the mailing list, introduce yourself and what you're interested in
-* get a membership card
-* interact with the [[vending machine]]
+* think about a good nickname
+* first, jump on our IRC server, that's where the buzz is ( #oslohackerspace on freenode and matrix )
+* get a membership card and a key to the building. Don't be shy, you should get those ASAP
+* come and use the space whenever you have time and will, you don't need anyone to do it.
 * put your own server/pi online in the [[nettlaug]] server room.
-* hang out on #oslohackerspace or matrix.
-* work on projects together
+* interact with the [[vending machine]]
+* come in person to tuesdays and saturdays, bring your laptop and whatever else you want to find.
+* hold a talk, tell us something fun
 * host a workshop
+* organize a fundraiser initiative
 
 h3. What do I get for the fee / What is my membership fee used for?
 
