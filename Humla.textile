@@ -11,6 +11,17 @@ h2. Historical Notes
 Humla became a project as early as 2003-4, but got structured into something concrete in 2005. The connection with the hacker culture has always been there: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The original Humla members had been involved in hackerspaces in Amsterdam and Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Autistici.org and Indymedia.org. Other members added up from the local radical network in Oslo, coming from other experiences like: Adbusters.no, Spis de Rike filmklubb, Rød Ungdom, Radio Nova, Radiorakel. This ethereogeneous group got to grow and prosper an later fractioned into different initiatives that later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no. And of course, the one and only still using the space, Hackeriet.no 
 
 
+h2. The hacker wing of Humla, what did they do?
+
+h3. The Hausmania net
+
+As early as in 2005, Hausmania did not have a functioning network. Some guys had stretched ethernet cables to everywhere in the building, without having any notion of how a LAN works. Hausmania provided a Nextgentel router, and the cables terminated there. That was it. The first project for the Humla members was about structuring and consolidating this chaos. By picking up computer parts in the trash or accepting hardware from different donators, a Linux router was set up. A mini-tower running a 486 and having 4 physical PCI network interfaces. Shaping of upward bandwidth was made possible using a shell script and tc commands. Support to network users was delivered as best-effort, and highly appreciated by hausmanians.
+
+h3. A "free internet cafe"
+
+From 2005 to 2007, Humla was the internet cafe of Hausmania, and had regular opening times every day from 18 to 22. Members of the organization committed to keep the place open every day, 2 of them for every day of the week. Saturdays were a collective meeting day. Limited number of pcs running Debian desktops (Woody) was kept in shape and offered for free for browsing the internet. All of these machines were assembled from computers found in the trash. A printer, coffee, and non alcoholic beverages were sold to the people visiting the space ( mainly hausmanians ). A internet Humla radio ( 24/7 mp3 streaming using darkice / icecast ) was kept online.     
+
+
 h2. Original Humla Manifesto
 
 * Hausmania * Universal * Mediahacktive * Laboratory of * Antagonism *
