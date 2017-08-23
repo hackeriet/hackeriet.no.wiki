@@ -1,5 +1,4 @@
-* pay through transfer, cash or izettle----
-58¤h1. Goals for the hackerspace.
+
 
 * Create a place where people can go to play with technology, create and collaborate in Oslo.
 * Be an independent and technology\-independent force to promote creativity and open culture. 
