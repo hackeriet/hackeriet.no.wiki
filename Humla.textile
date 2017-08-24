@@ -8,7 +8,7 @@ Humla was the project preceeding Hackeriet, using the same space, and having som
 
 h2. Historical Notes
 
-Humla became a project as early as 2003-4, but got structured into something concrete in 2005. The connection with the hacker culture has always been there: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The original Humla members had been involved in hackerspaces in Amsterdam and Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Autistici.org and Indymedia.org. Other members added up from the local radical network in Oslo, coming from other experiences like: Adbusters.no, Spis de Rike filmklubb, Rød Ungdom, Radio Nova, Radiorakel. This ethereogeneous group got to grow and prosper an later fractioned into different initiatives that later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no. And of course, the one and only still using the space, Hackeriet.no 
+Humla became a project as early as 2003-4, but got structured into something concrete in 2005. The connection with the hacker culture has always been there: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The original Humla members had been involved in hackerspaces in Amsterdam and Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Hackmeeting.org, Autistici.org and Indymedia.org. Other members added up from the local radical network in Oslo, coming from other experiences like: Adbusters.no, Spis de Rike filmklubb, Rød Ungdom, Radio Nova, Radiorakel. This ethereogeneous group got to grow and prosper an later fractioned into different initiatives that later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no. And of course, the one and only still using the space, Hackeriet.no 
 
 
 h2. The hacker wing of Humla, what did they do?
@@ -19,9 +19,9 @@ As early as in 2005, Hausmania did not have a functioning network. Some guys had
 
 h3. A "free internet cafe"
 
-From 2005 to 2007, Humla was the internet cafe of Hausmania, and had regular opening times every day from 18 to 22. Members of the organization committed to keep the place open every day, 2 of them for every day of the week. Saturdays were a collective meeting day. Limited number of pcs running Debian desktops (Woody) was kept in shape and offered for free for browsing the internet. All of these machines were assembled from computers found in the trash. A printer, coffee, and non alcoholic beverages were sold to the people visiting the space ( mainly hausmanians ). A internet Humla radio ( 24/7 mp3 streaming using darkice / icecast ) was kept online.     
+From 2005 to 2006, Humla was the internet cafe of Hausmania, and had regular opening times every day from 18 to 22. Members of the organization committed to keep the place open every day, shifts of 2 volunteers for every day of the week. Saturdays were a collective meeting day. Limited number of pcs running Debian desktops (Woody) were kept in shape and offered for free for browsing the internet. All of these machines were assembled from computers found in the trash. A printer, coffee, and non alcoholic beverages were sold to the people visiting the space ( mainly hausmanians ). A internet Humla radio ( 24/7 mp3 streaming using darkice / icecast ) was kept online.
 
-This initative faded in 2007 after acknowledging that the only people coming to use the space were from Hausmania, and mostly interested in checking mail, printing documents and having a place to hang out. Forces from the original initative reallocated themselves into the Hausmania net initiative, later baptized as "Linuxbrigaden", and provided support to the groups using the space.
+This initative faded in 2006 after acknowledging that the only people coming to use the space were from Hausmania, and mostly interested in checking mail, printing documents and having a warm place to hang out. This wasn't considered as rewarding enough in regard to the amount of effort required to keep the initative going. People from the original initative reallocated themselves into the Hausmania net initiative, later baptized as "Linuxbrigaden", and provided support to the groups using the space.
 
 h3. What about the other groups?
 
@@ -29,15 +29,16 @@ Most other groups used the space as a meeting room and a headquarter for initiat
 
 h3. The 2007 Trans Hack Meeting
 
-Inspired by the "transnational hacker meeting organized in Pula in 2004":http://twiki.pula.org/Transhackmeeting/WebHome a new edition was organized in 2007 in Oslo. Hackers from Italy and the Netherlands converged for a 4 days event. Hausmania provided simple lodging in the "himmelrom" at the top floor. 
+Inspired by the "transnational hacker meeting organized in Pula in 2004":http://twiki.pula.org/Transhackmeeting/WebHome a new edition was organized in 2007 in Oslo. Hackers from Italy and the Netherlands converged for a 3 days event. Hausmania provided simple lodging in the "himmelrom" at the top floor. 
 
 "Link to the invitation on Indymedia UK":https://www.indymedia.org.uk/en/2007/03/363919.html 
+"A short report from the blog of Alan Toner":https://knowfuture.wordpress.com/2007/06/25/transhackmeeting-in-oslo/
 
 h3. Political hackers, WHY?
 
 There were almost no other hackers at the time, and using Linux was a political statement in itself. Not really actually :-)
 In Norway you had a quite active demo scene and The Gathering of course. Said that, the hacker community at large was flourishing mostly in connection with radical politics in the rest of Europe, with CCC being probably the most moderate initiative (this fact in itself can give you and idea). There was no place that called itself hackerspace in Oslo in 2005, beside Humla. There were no people calling themselves as "hackers" reclaiming that identity as a positive one, beside people that were politically aware and biased, and used to the practice and think-tank behind political activism: reclaiming space in the city for self development and cultural activities. Like squatters do, like hausmanians did.
-Hacking was the link and the result of interleaving the academic IT community and the activist community: providing technological tools for political and cultural activities, low cost and DIY. We could not have used Windows, even if we had wanted to. Said that, not many activists liked Linux as a desktop OS... but they certainly tried.
+Hacking was the link and the result of interleaving the academic IT community and the activist community: providing technological tools for political and cultural activities, low cost and DIY.
 
 h2. Original Humla Manifesto
 
