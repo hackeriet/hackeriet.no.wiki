@@ -18,6 +18,11 @@ h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | star |
 
 The wired network used by Hausmania tenants. Sometimes available over Wifi as well.
 
+h3. vlan20 | 10.0.20.1/24 | 2a02:ed06:20::1/64 | hausmania,doors | pit-sw |
+
+VLAN for access control units tied to the building itself. (doors, related infrastructure)
+
+| 10.0.20.10 | no | hackeriet-doot | |
 
 h3. vlan23 | 10.0.23.1/24 | 2a02:ed06:23::1/64 | mgmt | pit-sw |
 
