@@ -1,5 +1,5 @@
 # General
-- [Public Chat Room](IRC-Chat)
+- [Public Chat Room (IRC)](IRC-Chat)
 - [Membership](membership)
 - [Payment](money)
 - [Presentations and Workshops](Call-for-presentations-and-workshops)
