@@ -9,7 +9,7 @@ Hackers need to eat.
 * Gourmet thai corner of Rosteds gate & Fredensborgveien. Great thai curry. Dishes around 100NOK. http://gourmetthai.no/
 * Nam Fah, on Nordre gate. Good Thai place. Around 110NOK. http://www.nam\-fah.com/
 * Sushi on corner of Rosted gate and Deichmans gate. Prices vary but not the most expensive sushi in the city.  
-* Pizza place across the street next to Kiwi. Pizzas, kebabs and falafels. They bake their own bread and pizza dough.
+* Pizza place across the street next to Kiwi. Pizzas, kebabs and falafels. They bake their own bread and pizza dough. 90-150NOK
 * Freddy Fuego has nice burritos. They serve meat, veggie and vegan styles. 90-150NOK depending on choices.
 
 ## Tips
