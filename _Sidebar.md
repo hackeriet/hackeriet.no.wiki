@@ -1,6 +1,12 @@
-# Sticky Pages
-- [Door](door)
+# General
 - [Membership](membership)
-- [Payments](payments)
+- [Payment](payments)
+- [Presentations and Workshops](Call-for-presentations-and-workshops)
+- [Financial and Hardware Donations](donations)
+# For Visitors
+- [Nearby Restaurants and Shops](food)
 # Infrastructure
+- [Doors and Access](door)
 - [IP Plan](IP-plan)
+# Emergencies
+- [Contact list](Contactlist-when-downtime)
