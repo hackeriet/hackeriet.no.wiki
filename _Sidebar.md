@@ -10,3 +10,5 @@
 - [IP Plan](IP-plan)
 # Emergencies
 - [Contact list](Contactlist-when-downtime)
+
+There are more uncategorized wiki pages in the Pages list.
