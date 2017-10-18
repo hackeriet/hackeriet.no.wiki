@@ -3,7 +3,7 @@
 - [Payment](money)
 - [Presentations and Workshops](Call-for-presentations-and-workshops)
 - [Financial and Hardware Donations](donations)
-- [Chat and Contact](IRC)
+- [IRC Chat](Chat)
 # For Visitors
 - [Nearby Restaurants and Shops](food)
 - [Parking](parking)
