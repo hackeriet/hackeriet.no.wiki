@@ -4,9 +4,9 @@ Sometimes it may seem like everyone in the room is having conversations you're n
 
 ### Connection details
 
-Server: chat.freenode.org 
-Port: 6667, 6697 (SSL)
-Channel: #oslohackerspace
+    Server: chat.freenode.org 
+    Port: 6667, 6697 (SSL)
+    Channel: #oslohackerspace
 
 ### Connect using a web browser
 
