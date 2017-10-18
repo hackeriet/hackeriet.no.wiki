@@ -1,9 +1,9 @@
 # General
+- [Public Chat Room](IRC-Chat)
 - [Membership](membership)
 - [Payment](money)
 - [Presentations and Workshops](Call-for-presentations-and-workshops)
 - [Financial and Hardware Donations](donations)
-- [IRC Chat](IRC-Chat)
 # For Visitors
 - [Nearby Restaurants and Shops](food)
 - [Parking](parking)
