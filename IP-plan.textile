@@ -68,7 +68,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
 | 185.35.202.211 | 2a02:ed06::211 | sshow.hackeriet.no (sshow) |
 | 185.35.202.212 | 2a02:ed06::212 | nat64.hackeriet.no (capitol) |
 | 185.35.202.213 | 2a02:ed06::face:b00k | ldap002.hackeriet.no (capitol) |
-| 185.35.202.214 | 2a02:ed06::214 | login.sometimes.works (bezaban, DNS will be updated) |
+| 185.35.202.214 | 2a02:ed06::214 2a02:ed06::f00b:39ff:fec5:9585 | login.hackeriet.no (bezaban) |
 | 185.35.202.215 | 2a02:ed06::215 og 2a02:ed06:beef:beef::1 | vpn.hackeriet.no (head) |
 | 185.35.202.216 | 2a02:ed06::216 | konrad.hackeriet.no (kbeckmann) |
 | 185.35.202.217 | 2a02:ed06::217 | pris.hackeriet.no (fnords) |
