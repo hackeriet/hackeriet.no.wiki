@@ -4,7 +4,7 @@ Hackeriets kontoer for innskudd.
 
 ## NB: For membership payments, please mark the payment note with your name or nick and "member".
 
-[[Membership|Dues can be found on the membership\-info page]].
+Membership dues can be found on the "membership info page":https://github.com/hackeriet/hackeriet.no/wiki/membership.
 
 <pre>
 Main & membership dues:  1254.05.75124
@@ -15,7 +15,6 @@ Cabaret/events:          1254.62.08980
 
 
 h2. Places to ask for grants
-
 
 * Sparebankstiftelsen DNB http://sparebankstiftelsen.no/
 * Frifond http://frifond.no/
