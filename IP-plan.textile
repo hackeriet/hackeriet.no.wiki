@@ -130,7 +130,6 @@ net.ipv6.conf.all.use_tempaddr = 0
 net.ipv6.conf.default.use_tempaddr = 0
 ```
 
-
 Fiber connection dump:
 ```
 Nett: 185.35.202.192/26
@@ -139,6 +138,12 @@ Linknett: 2a02:20c8:3460::/126 ::1 Blix ::2 Hackeriet
 Nett: 2a02:ed06::/32
 nameserver 91.205.184.10
 nameserver 91.205.187.202
+```
+
+Enable LLDPd.
+```
+apt install lldpd
+service start lldpd
 ```
 
 h2. Linknett
