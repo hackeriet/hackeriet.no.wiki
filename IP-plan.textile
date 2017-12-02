@@ -122,6 +122,14 @@ iface eth0 inet6 static
     gateway 2a02:ed06::1
 ```
 
+For /etc/sysctl.d/10-ipv6-privacy.conf
+```
+# Turn off IPv6 privacy extension in order to keep IP addresses for outgoing traffic static
+# (ref https://github.com/hackeriet/hackeriet.no/wiki/IP-plan)
+net.ipv6.conf.all.use_tempaddr = 0
+net.ipv6.conf.default.use_tempaddr = 0
+```
+
 
 Fiber connection dump:
 ```
