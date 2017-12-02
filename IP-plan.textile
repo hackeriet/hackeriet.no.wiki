@@ -4,7 +4,7 @@ h3. vlan2 | 10.10.2.1/24 | no ipv6 | hausmania,adm | BROKEN, no router! |
 
 Previously called "kontor", repurposed for anything official/non-tenant business of Hausmania.
 
-h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | star |
+h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | moon |
 
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
@@ -14,7 +14,7 @@ h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | star |
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 | on dhcpv4 | autoconf ipv6 (in DNS) | humladoor.hackeriet.no | |
 
-h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | star |
+h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | moon |
 
 The wired network used by Hausmania tenants. Sometimes available over Wifi as well.
 
@@ -30,7 +30,7 @@ h3. vlan23 | 10.0.23.1/24 | 2a02:ed06:23::1/64 | mgmt | pit-sw |
 
 This network is used for management of infrastructure like switches, routers and similar. No bmc/ipmi hosts, those live on vlan 230 below.
 
-| 10.0.23.3 | no | hackeriet-sw | (Catalyst 2960G) nettlaug@ / hauspw. replaces "hsw6" |
+| 10.0.23.3 | no | hackeriet-sw | (Catalyst 2960G) nettlaug@ / hauspw |
 | 10.0.23.5 | no | haus-core-sw | (Catalyst 2960G) nettlaug@, hauspw. in the basement. |
 | 10.0.23.6 | no | haus-4etg-sw | (Procurve 2626 J4900B) manager / hauspw. forth floor by door to room 1405. |
 | 10.0.23.8 | ? | haus-3etg-sw | third floor by door to room 1309. (not in place yet) |
@@ -42,14 +42,12 @@ This network is used for management of infrastructure like switches, routers and
 | 10.0.23.14 | no | pit-sw | Cisco 3560E nettlaug / hackeriet mgmt pw. |
 | 10.0.23.15 | no | brocade-sw | testsvitsj |
 | 10.0.23.16 | no | hole-sw (lo0) | Cisco 3560 | server rack |
-| 10.0.23.17 | no | star.hackeriet.no | Soekris router | server rack |
-
 
 h3. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | pit-sw |
 
 Not in use. No IPv4 NAT anywhere.
 
-h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | hole-sw |
+h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 
 | 185.35.202.196 | 2a02:ed06::196 | plague.hackeriet.no (lafa) |
 | 185.35.202.197 | 2a02:ed06::197 | entry.hackeriet.no (sshow) |
