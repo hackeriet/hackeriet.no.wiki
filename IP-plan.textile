@@ -75,6 +75,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.219 | 2a02:ed06::119  2a02:ed06::4b6f:f144:35db:7605| saturn.hackeriet.no (bezaban) |
 | 185.35.202.220 | 2a02:ed06::2312 | host001.hackeriet.no (capitol) |
 | 185.35.202.221 | 2a02:ed06::221 | tor-node001.hackeriet.no |
+| 185.35.202.221 | 2a02:ed06::222 | tor-node002.hackeriet.no |
 | 185.35.202.223 | 2a02:ed06::223 | host002.hackeriet.no (capitol) |
 | 185.35.202.224 | 2a02:ed06::224 | matrix.hackeriet.no (krav) |
 | 185.35.202.225 | 2a02:ed06::225 | forum.hausmania.org |
