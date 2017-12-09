@@ -22,7 +22,7 @@ h3. vlan20 | 10.0.20.1/24 | 2a02:ed06:20::1/64 | hausmania,doors | pit-sw |
 
 VLAN for access control units tied to the building itself. (doors, related infrastructure)
 
-| 10.0.20.10 | no | hackeriet-door | |
+| 10.0.20.10 | no | hackeriet-door | https://github.com/hackeriet/door |
 
 DHCPv4 running on pit-sw handing out 10.0.20.50-254. (configured, but untested per 2017-10-14)
 
