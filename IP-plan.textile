@@ -8,7 +8,6 @@ h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | moon |
 
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
-| 10.10.3.15 | no ipv6 | hackeriet-door.haus.hackeriet.no | hackeriet door lock pi |
 | 10.10.3.16 | dhcp6 | hackeriet-button.haus.hackeriet.no | space status button pi (eth fallback) |
 | 10.10.3.17 | dhcp6 | hackeriet-button.haus.hackeriet.no | space status button pi (wlan) |
 | 10.10.3.20 | no ipv6 | dc-ap1 | access point, possibly physically on vlan130. hackeriet / hackeriet mgmt pw. |
