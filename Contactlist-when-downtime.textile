@@ -25,6 +25,9 @@ Dominik - responsible for paying the bills ( speak English to him ) - 936 488 83
 
 [[Blix solutions]]
 
+Check this page to see if there are problems with our provider
+https://www.blix.com/sections/info/driftsmeldinger
+
 These guys are upstream, so they don't need to be informed about downtimes, they will inform us since they are our provider. 
 * Take contact with them only when you are 100% sure that the problem is not on our side. Always check that our infrastructure
 is correctly powered and functional before taking contact. 
