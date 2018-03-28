@@ -1,5 +1,3 @@
-
-
 A hacker's mind is always looking for cool new things to learn, thus Hackeriet is always looking for interesting talks and workshops.
 
 Are you working on a cool project and would like to show it off or discuss some problems you encountered? Tell us about it!
@@ -16,11 +14,11 @@ Do you know what your hacker friends and colleagues are working on? Ask them if 
 
 And last but not least, a looming presentation deadline can be a great motivation to research a particular topic. We'd be happy to set that deadline for you!
 
-Hackeriet is what YOU make it! And remember, you don't have to be a super\-skilled uber\-expert to have valuable knowledge to share!
+Hackeriet is what YOU make it! And remember, you don't have to be a super-skilled uber-expert to have valuable knowledge to share!
 
 h3. Contact us:
-* [post@hackeriet.no](mailto:post@hackeriet.no) or on the [[/mailinglist]]
-* on irc: [#oslohackerspace](irc://irc.freenode.net/#oslohackerspace) on [Freenode](http://freenode.net/irc_servers.shtml). Or use the [web chat](http://webchat.freenode.net?channels=oslohackerspace&uio=d4).
-* on twitter: [@hackeriet](https://twitter.com/#!/hackeriet)
+* "post@hackeriet.no":mailto:post@hackeriet.no or on the [[/mailinglist]]
+* on irc: "#oslohackerspace":irc://irc.freenode.net/#oslohackerspace on "Freenode":http://freenode.net/irc_servers.shtml. Or use the "web chat":http://webchat.freenode.net?channels=oslohackerspace&uio=d4.
+* on twitter: "@hackeriet":https://twitter.com/#!/hackeriet
 * or just come see us at our regular meetings Wednesdays/Saturdays
 
