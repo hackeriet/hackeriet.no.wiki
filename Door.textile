@@ -1,5 +1,6 @@
 * "Design patterns":https://wiki.hackerspaces.org/Design_Patterns on hackerspace organizations.----
-9¤h1. System Door Lock
+
+h1. System Door Lock
 
 System Design Objectives:
 
@@ -9,17 +10,14 @@ semi\-decentralized. network attached.
 
 h2. Overview:
 
-Raspberry PI's with raspberian + relays + strike locks + rfid readers +
-
-(vastly overdimentioned, but practical and economical)
+Raspberry Pi's with Raspbian, relays, strike locks and RFID/NFC readers.
 
 [[Specification]]
 
-
 h2. Status:
 
-PI operates relay and opens/locks the strike lock through gpio and shell scripts, opening the Humla door.
-Designs are in motion to expand this to the outer perimiter of the Haus.
+Pi operates relay and NFC readers and opens the strike lock through GPIO pins with shell scripts.
+See the "door repo":https://github.com/hackeriet/door for more information.
 
 h2. Documentation:
 
