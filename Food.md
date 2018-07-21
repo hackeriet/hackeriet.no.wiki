@@ -11,6 +11,7 @@ Hackers need to eat.
 * Sushi on corner of Rosted gate and Deichmans gate. Prices vary but not the most expensive sushi in the city.  
 * Pizza place across the street next to Kiwi. Pizzas, kebabs and falafels. They bake their own bread and pizza dough. 90-150NOK
 * Freddy Fuego has nice burritos. They serve meat, veggie and vegan styles. 90-150NOK depending on choices.
+* Peloton, a bar/café, has both normal and vegan pizza, coffee, and homemade ice cream at Torggata 35. https://www.pelotonbar.no/
 
 ## Tips
 
