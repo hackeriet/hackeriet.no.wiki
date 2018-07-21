@@ -6,13 +6,11 @@ Membership is paid monthly by standing order. Running an organisation like this 
 
 h2. Membership dues
 
-* Regular members: 250kr monthly / 2750kr yearly
-* Students : 150kr monthly / 1650kr yearly
+* Regular members: 250kr monthly
+* Students : 150kr monthly
 * Sponsorship membership: as much as you wish. Our suggestion: 500kr monthly / 5500kr yearly
 
-Pay by bank transfer to account number: 1254.05.75124. Mark the transaction with your name.
-
-If you pay for a whole year you can subtract one month as rebate.
+Pay by bank transfer to account number *1254.05.75124* and mark the transaction with your name.
 
 Supporting membership is for those who wish to support Hackeriet's activities financially. We can provide invoices for supporting members upon request. Contact finance - AT - hackeriet.no.
 
