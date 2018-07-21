@@ -1,70 +1,70 @@
+I've included the bylaws in Norwegian below. If someone has time to translate them to english as well, it would be appreciated.
+
 ----
-48Â¤_I've included the bylaws in Norwegian below. If someone has time to translate them to english as well, it would be appreciated.
-_
 
 h1. Vedtekter for Hackeriet
 
-§ 1 Foreningens navn
+Â§ 1 Foreningens navn
 
 Foreningens navn er Hackeriet og den ble stiftet 2009\-12\-17.
 
-§ 2 Foretakets tilholdssted
+Â§ 2 Foretakets tilholdssted
 
 Foretaket har sitt tilholdssted i Oslo kommune.
 
-§ 3 Formål
+Â§ 3 FormÃ¥l
 
-Forenings formål er å:
+Forenings formÃ¥l er Ã¥:
 
-Tilby et fysisk sted som medlemmer og andre inviterte kan bruke for å leke med teknologi, skape, lære og samarbeide.
-Være en partipolitisk uavhengig og teknologinøytral organisasjon som fremmer kreativitet og åpenhetskultur.
-Være en egalitær organisasjon der avgjørelser tas av de som er villige til å gjøre jobben.
-Være en ideell organisasjon. Eventuelt overskudd skal reinvesteres etter foreningens formål.
-§ 4 Juridisk person
+Tilby et fysisk sted som medlemmer og andre inviterte kan bruke for Ã¥ leke med teknologi, skape, lÃ¦re og samarbeide.
+VÃ¦re en partipolitisk uavhengig og teknologinÃ¸ytral organisasjon som fremmer kreativitet og Ã¥penhetskultur.
+VÃ¦re en egalitÃ¦r organisasjon der avgjÃ¸relser tas av de som er villige til Ã¥ gjÃ¸re jobben.
+VÃ¦re en ideell organisasjon. Eventuelt overskudd skal reinvesteres etter foreningens formÃ¥l.
+Â§ 4 Juridisk person
 
-Foreningen er en frittstående juridisk person med upersonlig og begrenset ansvar for gjeld.
+Foreningen er en frittstÃ¥ende juridisk person med upersonlig og begrenset ansvar for gjeld.
 
-§ 5 Medlemmer
+Â§ 5 Medlemmer
 
-Alle som støtter foreningens formål og betaler medlemskontigent kan være medlem.
+Alle som stÃ¸tter foreningens formÃ¥l og betaler medlemskontigent kan vÃ¦re medlem.
 
-§ 6 Stemmerett og valgbarhet
+Â§ 6 Stemmerett og valgbarhet
 
 Alle medlemmer har stemmerett. Alle er valgbare til tillitsverv i foreningen.
 
-§ 7 Kontingent
+Â§ 7 Kontingent
 
-Kontingenten fastsettes av årsmøtet.
+Kontingenten fastsettes av Ã¥rsmÃ¸tet.
 
-§ 8 Tillitsvalgtes godtgjørelse
+Â§ 8 Tillitsvalgtes godtgjÃ¸relse
 
 Tillitsvalgte skal ikke motta honorar for sine verv utover refusjon for faktiske, dokumenterte utgifter. Tapt arbeidsfortjeneste regnes ikke som utgift.
 
-§ 9 Årsmøte
+Â§ 9 Ã…rsmÃ¸te
 
-Årsmøtet, som holdes hvert år i april måned, er foreningens høyeste myndighet.
+Ã…rsmÃ¸tet, som holdes hvert Ã¥r i april mÃ¥ned, er foreningens hÃ¸yeste myndighet.
 
-Årsmøtet innkalles av styret med minst 1 måneds varsel, direkte til medlemmene og eventuelt ved kunngjøring i andre media. Forslag som skal behandles på årsmøtet skal være sendt til styret senest 2 uker før årsmøtet. Fullstendig saksliste må være tilgjengelig for medlemmene senest 1 uke før årsmøtet.
+Ã…rsmÃ¸tet innkalles av styret med minst 1 mÃ¥neds varsel, direkte til medlemmene og eventuelt ved kunngjÃ¸ring i andre media. Forslag som skal behandles pÃ¥ Ã¥rsmÃ¸tet skal vÃ¦re sendt til styret senest 2 uker fÃ¸r Ã¥rsmÃ¸tet. Fullstendig saksliste mÃ¥ vÃ¦re tilgjengelig for medlemmene senest 1 uke fÃ¸r Ã¥rsmÃ¸tet.
 
-Alle medlemmer har adgang til årsmøtet. Årsmøtet kan invitere andre personer og/eller media til å være til stede.
+Alle medlemmer har adgang til Ã¥rsmÃ¸tet. Ã…rsmÃ¸tet kan invitere andre personer og/eller media til Ã¥ vÃ¦re til stede.
 
-Årsmøtet er vedtaksført med det antall stemmeberettigede medlemmer som møter. Ingen har mer enn én stemme, og stemmegivning kan ikke skje ved fullmakt.
+Ã…rsmÃ¸tet er vedtaksfÃ¸rt med det antall stemmeberettigede medlemmer som mÃ¸ter. Ingen har mer enn Ã©n stemme, og stemmegivning kan ikke skje ved fullmakt.
 
-På årsmøtet kan ikke behandles forslag om vedtektsendring som ikke er oppført på sakslisten senest 1 uke før årsmøtet. Andre saker kan behandles og avgjøres når 2/3 av de fremmøtte krever det. Slik beslutning kan bare tas i forbindelse med godkjenning av sakslisten.
+PÃ¥ Ã¥rsmÃ¸tet kan ikke behandles forslag om vedtektsendring som ikke er oppfÃ¸rt pÃ¥ sakslisten senest 1 uke fÃ¸r Ã¥rsmÃ¸tet. Andre saker kan behandles og avgjÃ¸res nÃ¥r 2/3 av de fremmÃ¸tte krever det. Slik beslutning kan bare tas i forbindelse med godkjenning av sakslisten.
 
-Årsmøtet ledes av valgt ordstyrer. Ordstyreren behøver ikke å være medlem av foreningen.
+Ã…rsmÃ¸tet ledes av valgt ordstyrer. Ordstyreren behÃ¸ver ikke Ã¥ vÃ¦re medlem av foreningen.
 
-§ 10 Stemmegivning på årsmøtet
+Â§ 10 Stemmegivning pÃ¥ Ã¥rsmÃ¸tet
 
-Med mindre annet er bestemt skal et vedtak for å være gyldig være truffet med alminnelig flertall av de avgitte stemmene. Blanke stemmer skal ikke anses som avgitt, men skal protokollføres i årsmøtets referat.
+Med mindre annet er bestemt skal et vedtak for Ã¥ vÃ¦re gyldig vÃ¦re truffet med alminnelig flertall av de avgitte stemmene. Blanke stemmer skal ikke anses som avgitt, men skal protokollfÃ¸res i Ã¥rsmÃ¸tets referat.
 
-Når det ved valg skal velges flere ved en avstemming, må alle for å anses valgt ha mer enn halvparten av de avgitte stemmene. Dette gjelder ikke ved valg av vararepresentanter. Hvis ikke tilstrekkelig mange kandidater har oppnådd dette i første omgang, anses de valgt som har fått mer enn halvparten av stemmene. Det foretas så bundet omvalg mellom de øvrige kandidatene, og etter denne avstemmingen anses de valgt som har fått flest stemmer. Er det ved omvalg stemmelikhet, avgjøres valget av ordstyreren.
+NÃ¥r det ved valg skal velges flere ved en avstemming, mÃ¥ alle for Ã¥ anses valgt ha mer enn halvparten av de avgitte stemmene. Dette gjelder ikke ved valg av vararepresentanter. Hvis ikke tilstrekkelig mange kandidater har oppnÃ¥dd dette i fÃ¸rste omgang, anses de valgt som har fÃ¥tt mer enn halvparten av stemmene. Det foretas sÃ¥ bundet omvalg mellom de Ã¸vrige kandidatene, og etter denne avstemmingen anses de valgt som har fÃ¥tt flest stemmer. Er det ved omvalg stemmelikhet, avgjÃ¸res valget av ordstyreren.
 
-§ 11 Årsmøtets oppgaver
+Â§ 11 Ã…rsmÃ¸tets oppgaver
 
-Årsmøtet skal:
+Ã…rsmÃ¸tet skal:
 
-Behandle styrets årsmelding
+Behandle styrets Ã¥rsmelding
 
 Behandle foreningens regnskap
 
@@ -82,44 +82,44 @@ b) Styremedlemmer
 
 c) evt. Revisor og dennes stedfortreder
 
-§ 12 Ekstraordinære årsmøter
+Â§ 12 EkstraordinÃ¦re Ã¥rsmÃ¸ter
 
-Ekstraordinære årsmøter holdes når styret bestemmer det, når minst en tidel av de stemmeberettigede medlemmene krever det, eller når revisor krever det.
+EkstraordinÃ¦re Ã¥rsmÃ¸ter holdes nÃ¥r styret bestemmer det, nÃ¥r minst en tidel av de stemmeberettigede medlemmene krever det, eller nÃ¥r revisor krever det.
 
-Det innkalles på samme måte som for ordinære årsmøter, med minst 14 dagers varsel.
+Det innkalles pÃ¥ samme mÃ¥te som for ordinÃ¦re Ã¥rsmÃ¸ter, med minst 14 dagers varsel.
 
-Ekstraordinært årsmøte kan bare behandle og ta avgjørelse i de sakene som er kunngjort i innkallingen.
+EkstraordinÃ¦rt Ã¥rsmÃ¸te kan bare behandle og ta avgjÃ¸relse i de sakene som er kunngjort i innkallingen.
 
-§ 13 Styret
+Â§ 13 Styret
 
-Foreningen ledes av et styre på mellom 4 og 6 medlemmer. Styret er høyeste myndighet mellom årsmøtene.
+Foreningen ledes av et styre pÃ¥ mellom 4 og 6 medlemmer. Styret er hÃ¸yeste myndighet mellom Ã¥rsmÃ¸tene.
 
 Styret skal:
 
-Iverksette årsmøtets bestemmelser.
+Iverksette Ã¥rsmÃ¸tets bestemmelser.
 
 Oppnevne etter behov komiteer/utvalg/personer for spesielle oppgaver og utarbeide instruks for disse.
 
-Administrere og føre nødvendig kontroll med foreningens økonomi i henhold til de til enhver tid gjeldende instrukser og bestemmelser.
+Administrere og fÃ¸re nÃ¸dvendig kontroll med foreningens Ã¸konomi i henhold til de til enhver tid gjeldende instrukser og bestemmelser.
 
 Representere foreningen utad.
 
 Enten 3 styremedlemmer i fellesskap, eller styreleder og 1 styremedlem i fellesskap, har prokura og signaturrett for foreningen.
 
-Foreningen skal informeres skriftlig minimum 2 dager før prokura eller signaturrett benyttes.
+Foreningen skal informeres skriftlig minimum 2 dager fÃ¸r prokura eller signaturrett benyttes.
 
-Styret skal holde møte når et flertall av styremedlemmene forlanger det.
+Styret skal holde mÃ¸te nÃ¥r et flertall av styremedlemmene forlanger det.
 
-Styret er vedtaksført når et flertall av styrets medlemmer er til stede. Vedtak fattes med flertall av de avgitte stemmene. Ved stemmelikhet teller møtelederens stemme dobbelt.
+Styret er vedtaksfÃ¸rt nÃ¥r et flertall av styrets medlemmer er til stede. Vedtak fattes med flertall av de avgitte stemmene. Ved stemmelikhet teller mÃ¸telederens stemme dobbelt.
 
-§ 14 Vedtektsendring
+Â§ 14 Vedtektsendring
 
-Endringer i disse vedtekter kan bare foretas på ordinært eller ekstraordinært årsmøte etter å ha vært på sakslisten, og det kreves 2/3 flertall av de avgitte stemmene.
+Endringer i disse vedtekter kan bare foretas pÃ¥ ordinÃ¦rt eller ekstraordinÃ¦rt Ã¥rsmÃ¸te etter Ã¥ ha vÃ¦rt pÃ¥ sakslisten, og det kreves 2/3 flertall av de avgitte stemmene.
 
-§ 15 Oppløsning
+Â§ 15 OpplÃ¸sning
 
-Oppløsning av foreningen kan bare behandles på ordinært årsmøte. Blir oppløsning vedtatt med minst 2/3 flertall, innkalles ekstraordinært årsmøte minst 3 måneder senere der oppløsningen iverksettes etter et bekreftende avstemming med 2/3 flertall.
+OpplÃ¸sning av foreningen kan bare behandles pÃ¥ ordinÃ¦rt Ã¥rsmÃ¸te. Blir opplÃ¸sning vedtatt med minst 2/3 flertall, innkalles ekstraordinÃ¦rt Ã¥rsmÃ¸te minst 3 mÃ¥neder senere der opplÃ¸sningen iverksettes etter et bekreftende avstemming med 2/3 flertall.
 
-Sammenslutning med andre foreninger anses ikke som oppløsning. Vedtak om sammenslutning og nødvendige vedtektsendringer i tilknytning til dette treffes i samsvar med bestemmelsene om vedtektsendring, jfr. §14 15.
+Sammenslutning med andre foreninger anses ikke som opplÃ¸sning. Vedtak om sammenslutning og nÃ¸dvendige vedtektsendringer i tilknytning til dette treffes i samsvar med bestemmelsene om vedtektsendring, jfr. Â§14 15.
 
 
