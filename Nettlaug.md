@@ -5,7 +5,7 @@ stående i Hackeriets serverrom.
 
 <img style="float: right;" src="https://hackeriet.no/images/nettlaug/IMG_20141028_215110.jpg" width=40%>
 
-Per September 2016 koster det kr 350,- per måned å ha en server stående. Da får man rackplass, en (global) IPv4-adresse og delt tilgang på nettforbindelsen vår. Om du bare vil ha en pi stående, koster det 50 kr/mnd. Man må være med i Hackeriet for å bli med i nettlauget.
+Per Januar 2017 koster det kr 250,- per måned å ha en server stående. Da får man rackplass, en (global) IPv4-adresse, et `/48` IPv6 subnet, og delt tilgang på nettforbindelsen vår. Om du bare vil ha en pi stående, koster det 50 kr/mnd. Man må være med i Hackeriet for å bli med i nettlauget.
 
 Nettlauget er også ansvarlig for internettforbindelsen til Hackeriet, Hausmania og H40. Vi driver svitsjer, routere og slikt. Om du synes sånt er morro, bli med!
 
