@@ -4,7 +4,7 @@
 - [Payment](Money)
 - [Presentations and Workshops](Call-for-presentations-and-workshops)
 - [Financial and Hardware Donations](Donations)
-- [Code-of-Conduct](Code of Conduct)
+- [Code of Conduct](Code-of-Conduct)
 # For Visitors
 - [Nearby Restaurants and Shops](Food)
 - [Parking](parking)
