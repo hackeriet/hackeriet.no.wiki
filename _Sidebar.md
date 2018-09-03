@@ -1,11 +1,12 @@
 # General
 - [Public Chat Room (IRC)](IRC-Chat)
-- [Membership](membership)
-- [Payment](money)
+- [Membership](Membership)
+- [Payment](Money)
 - [Presentations and Workshops](Call-for-presentations-and-workshops)
-- [Financial and Hardware Donations](donations)
+- [Financial and Hardware Donations](Donations)
+- [Hackeriet's-Code-of-Conduct-and-community-expectation](code of conduct)
 # For Visitors
-- [Nearby Restaurants and Shops](food)
+- [Nearby Restaurants and Shops](Food)
 - [Parking](parking)
 # Infrastructure
 - [Server Room](Nettlaug)
