@@ -1,6 +1,10 @@
-h1. IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/
+h1. XXX
+IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/
+XXX
 
 PM kfh@freenode if you need the login password.
+
+***
 
 This is the authoritative list of how/what is using the IPv4-adresses we routed to us. 
 
@@ -163,4 +167,3 @@ h2. Linknett
 
 | - | 10.0.127.12/30 | 2A02:ED06:1000:1::1/64 | link,hole-sw,star | - |
 | vlan2101 | 10.0.127.16/30 | 2a02:ed06:1000:2::1/64 | link,hole-sw,pit-sw | - |
-
