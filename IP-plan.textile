@@ -1,4 +1,4 @@
-h1. IP plan moved to https://ip.hackeriet.no/
+h1. IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/
 
 PM kfh@freenode if you need the login password.
 
