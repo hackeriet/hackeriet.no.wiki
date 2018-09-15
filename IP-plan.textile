@@ -1,3 +1,7 @@
+h1. IP plan moved to https://ip.hackeriet.no/
+
+PM kfh@freenode if you need the login password.
+
 This is the authoritative list of how/what is using the IPv4-adresses we routed to us. 
 
 h3. vlan2 | 10.10.2.1/24 | no ipv6 | hausmania,adm | BROKEN, no router! |
