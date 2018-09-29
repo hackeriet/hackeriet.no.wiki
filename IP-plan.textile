@@ -1,10 +1,4 @@
-h1. XXX
-IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/
-XXX
-
-PM kfh@freenode if you need the login password.
-
-***
+sept 2018: IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/ PM kfh@freenode if you need the login password. (but ip.hackeriet.no crashed during power utage sept 2018, so this is currently offline)
 
 29 sept 2018: switch innover i gangen byttet ut med dum 16 port switch kablet rett til vlan10 så folk kommer på nett. (ikke alle kabler er koblet til). den gamle switchen laget rare viftelyder og blinket rødt, denne er skrudd av men er fortsatt på stedet.
 
