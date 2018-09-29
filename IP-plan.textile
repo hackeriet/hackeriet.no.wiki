@@ -6,6 +6,8 @@ PM kfh@freenode if you need the login password.
 
 ***
 
+29 sept 2018: switch innover i gangen byttet ut med dum 16 port switch kablet rett til vlan10 så folk kommer på nett. (ikke alle kabler er koblet til). den gamle switchen laget rare viftelyder og blinket rødt, denne er skrudd av men er fortsatt på stedet.
+
 This is the authoritative list of how/what is using the IPv4-adresses we routed to us. 
 
 h3. vlan2 | 10.10.2.1/24 | no ipv6 | hausmania,adm | BROKEN, no router! |
