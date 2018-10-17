@@ -1,5 +1,7 @@
 Pass is the secrets-sharing infra we use at hackeriet. It's low effort, and every write becomes a commit. Since _Hackerpass_ is on a private repo, the README.md file from that repo is pasted below so others can benefit from the docs.
 
+The name _Hackerpass_ is something we chose at one time. Feel free to name your own shared pass repo _pinkfluffyunicornpass_ or something to avoid confusion. :unicorn: 
+
 ***
 
 
