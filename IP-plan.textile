@@ -1,3 +1,7 @@
+6 jan 2019: ONLINE AGAIN - IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/
+
+PM kfh@freenode if you need the login password (temporary solution until management pw is in hackerpass).
+
 5 oct 2018: fikset problemer med nettet innover i gangen: (1.) det var en annen DHCP server (192.168.0.0/24) på en av kablingspunktene. denne kabelen ble identifisert og merket med en firkant grå sølvtape. (2.) satt opp ett aksesspunt med en unify g/n jeg fant på labben. aksesspunktet (hausmania) ble satt på samme fysiske sted som et defunct privat aksesspunkt (AirlinkNNNNN), på 1 etasje, innerst til høyre. (3.) ekstra 5 porter svitsj ble tapet til veggen TODO: optimalisére vekk.
 
 sept 2018: (currently offline) IP plan moved to "https://ip.hackeriet.no/":https://ip.hackeriet.no/ PM kfh@freenode if you need the login password. (but ip.hackeriet.no crashed during power utage sept 2018, so this is currently offline)
