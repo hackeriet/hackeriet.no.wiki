@@ -9,7 +9,7 @@
 - [Nearby Restaurants and Shops](Food)
 - [Parking](parking)
 # For Members
-- [Waste Disposal][]
+- [Waste Disposal](Waste-Disposal)
 # Infrastructure
 - [Server Room](Nettlaug)
 - [Doors and Access](door)
