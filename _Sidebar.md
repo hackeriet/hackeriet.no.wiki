@@ -8,6 +8,8 @@
 # For Visitors
 - [Nearby Restaurants and Shops](Food)
 - [Parking](parking)
+# For Members
+- [Waste Disposal][]
 # Infrastructure
 - [Server Room](Nettlaug)
 - [Doors and Access](door)
