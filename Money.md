@@ -9,7 +9,7 @@ Membership dues can be found on the [membership info page](https://github.com/ha
 ```
 Main & membership dues:  1254.05.75124
 Nettlaug:                1254.62.08964
-Bar og iZettle:          1254.62.08972
+Bar og iZettle:          1254.62.08972 (Vipps: 577659)
 Cabaret/events:          1254.62.08980
 ```
 
