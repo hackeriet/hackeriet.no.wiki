@@ -24,6 +24,7 @@ h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | moon |
 | 10.10.3.20 | no ipv6 | dc-ap1 | access point, possibly physically on vlan130. hackeriet / hackeriet mgmt pw. |
 | 10.10.3.21 | 2001:16d8:eee2:3::21 | razor.hackeriet.no | (SDR station) |
 | 10.10.3.22 | 2a02:ed06:3::10:10:3:22 | - | vend-lcd (LCD screen on vending machine) |
+| 10.10.3.23 | 2a02:ed06:3::10:10:3:23 | - | zigbee-sjn (Rasbian w/Zigbee card) |
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 
 h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | moon |
