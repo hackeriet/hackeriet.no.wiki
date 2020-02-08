@@ -24,6 +24,7 @@ h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | moon |
 | 10.10.3.20 | no ipv6 | dc-ap1 | access point, possibly physically on vlan130. hackeriet / hackeriet mgmt pw. |
 | 10.10.3.21 | 2001:16d8:eee2:3::21 | razor.hackeriet.no | (SDR station) |
 | 10.10.3.22 | 2a02:ed06:3::10:10:3:22 | - | vend-lcd (LCD screen on vending machine) |
+| 10.10.3.23 | 2a02:ed06:3::10:10:3:23 | - | zigbee-sjn (Rasbian w/Zigbee card) |
 | on dhcpv4 | autoconf ipv6 (in DNS) | vending.hackeriet.no | |
 
 h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | moon |
@@ -86,12 +87,12 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.215 | 2a02:ed06::215 og 2a02:ed06:beef:beef::1 | vpn.hackeriet.no (head) |
 | 185.35.202.216 | 2a02:ed06::216 | konrad.hackeriet.no (kbeckmann) |
 | 185.35.202.217 | 2a02:ed06::217 | pris.hackeriet.no (fnords) |
-| 182.35.202.218 | 2a02:ed06::218 | sgo |
+| 182.35.202.218 | 2a02:ed06::218 | d.hackeriet.no (nixops, sgo) |
 | 185.35.202.219 | 2a02:ed06::119  2a02:ed06::4b6f:f144:35db:7605| saturn.hackeriet.no (bezaban) |
-| 185.35.202.220 | 2a02:ed06::202 | gitlab.hackeriet.no (var: host001.hackeriet.no (capitol), 2a02:ed06::2312) |
+| 185.35.202.220 | 2a02:ed06::202 | isbit.hackeriet.no (nixops, sgo) |
 | 185.35.202.221 | 2a02:ed06::221 | tor-node001.hackeriet.no |
 | 185.35.202.222 | 2a02:ed06::222 | tor-node002.hackeriet.no |
-| 185.35.202.223 | 2a02:ed06::223 | host002.hackeriet.no (capitol) |
+| 185.35.202.223 | 2a02:ed06::223 | voq.hackeriet.no (sgo) |
 | 185.35.202.224 | 2a02:ed06::224 | matrix.hackeriet.no (krav) |
 | 185.35.202.225 | 2a02:ed06::225 | forum.hausmania.org |
 | 185.35.202.226 | 2a02:ed06::b1ac:b10c | (rediger.)hausmania.org |

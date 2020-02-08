@@ -12,5 +12,5 @@ Sometimes it may seem like everyone in the room is having conversations you're n
 
 Use the web chat. Be patient. It might take hours for someone to react to your question. 
 
-Either [connect via Matrix with Riot.im](https://riot.im/app/#/room/#freenode_#oslohackerspace:matrix.org) or use the [webchat at freenode.net](https://webchat.freenode.net/?channels=%23oslohackerspace).
+Either [connect via Matrix](https://matrix.to/#/#freenode_#oslohackerspace:matrix.org) or use the [webchat at freenode.net](https://webchat.freenode.net/?channels=%23oslohackerspace).
 
