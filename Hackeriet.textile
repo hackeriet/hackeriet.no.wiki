@@ -1,15 +1,14 @@
 
 h2. Early History
 
-Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. They had some meetings in different locations around town in Oslo as early as (year). The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
+Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) who identified and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. The group called themselves They had some meetings in different locations around town in Oslo as early as 2009. They identified themselves as "Makers.no":https://web.archive.org/web/20101219025656/http://makers.no/ The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
 
 "Bytopia":https://bytopia.no
 "Motmakt":https://web.archive.org/web/20110724181746/http://motmakt.no/
 
-with a certain overlap of members, a pretty cheap rent agreement. Regardless of that Humla as a whole experienced a certain lack of responsibility from the aforementioned groups in the maintenance of the space. The #oslohackerspace hackers were then invited to visit Humla and possibly to use it as a shared space together with the other groups, at the beginning for free.
+with a certain overlap of members, and a pretty cheap rent agreement. Regardless of that Humla as a whole experienced a certain lack of responsibility from the aforementioned groups in the maintenance of the space. The #oslohackerspace hackers were then invited to visit Humla and possibly to use it as a shared space together with the other groups, at the beginning for free.
 
 <pre>
-
 [oslospace] hackspace - location available
 Thu Oct 28 23:25:59 CEST 2010
 
@@ -74,7 +73,6 @@ What do you think, how should we proceed?
 
 Cheers,
   0K
-
 </pre>
 
 h3. The merge, or "all your bases belong to us"
