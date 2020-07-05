@@ -1,7 +1,79 @@
 
 h2. Early History
 
-Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. They had some meetings in different locations around town in Oslo as early as (year). The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture, and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had several groups using the space and a pretty cheap rent agreement, but experienced a lack of responsibility from the aforementioned groups in the maintenance of the space. The #oslohackerspace hackers were then invited to voisit Humla and possibly to use it as a shared space together with the other groups, at the beginning for free.
+Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. They had some meetings in different locations around town in Oslo as early as (year). The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
+
+"Bytopia":https://bytopia.no
+"Motmakt":https://web.archive.org/web/20110724181746/http://motmakt.no/
+
+with a certain overlap of members, a pretty cheap rent agreement. Regardless of that Humla as a whole experienced a certain lack of responsibility from the aforementioned groups in the maintenance of the space. The #oslohackerspace hackers were then invited to visit Humla and possibly to use it as a shared space together with the other groups, at the beginning for free.
+
+bc..
+
+[oslospace] hackspace - location available
+Thu Oct 28 23:25:59 CEST 2010
+
+Hi all!
+Hei alle,
+
+for å ikke være ekskluderende tar jeg dette på engelsk:
+
+let me introduce myself: I am one of a few that run the hacker group
+Linuxbrigaden at Humla, in the venerable house of Hausmania. I'm also
+a computer professional and budding physicist, be that as it may.
+
+Our thing at Linuxbrigaden so far has been helping spread the hackish
+word, hosting installfests, teaching sessions and "alternative tech"
+seminars/hackathons at Humla. We've had a couple of deathmatches. Only
+good can come of getting hackish folk to meet IRL, we believe.
+We were funded this year by Frifond to do events.
+
+It was recently suggested that Humla would be a good place for oslo
+hacker space, currently looking for room to let.
+
+We have some space here :-)
+There is a coffee maker, some terminals and chairs, a gigabit
+backbone, a gateway and a lot of infrastructure. A locked server room
+full of screens, and a steady supply of surplus hardware from last
+year. A lot of switches. An oscilloscope and a vector scope that seem
+to power on. Lots of wires and odd ends. A bar and a fridge. One of
+the nicest PA's around. Enough gear to be able to give away desktops
+to anyone who wants to learn how to build them.
+Did I mention the coffee maker?
+
+Linuxbrigaden is also an umbrella that provides internet access, free
+and open wifi and infrastructure to the greater Hausmania Kulturhus
+including galleries, workshops and theater. We're not around much but
+we try and keep our servers going.
+
+We have plenty of real, impactful projects for the novice and advanced
+hacker alike, and we promote a playful environment of constant
+learning where there is room for error, for as you might know one
+learns best from one's own mistakes.
+
+We have interesting neighbours who don't mind noise at odd hours.
+
+Humla started out as an infoshop and cafe but it is a little too far
+from "the street" to support itself in this manner, so it's currently
+a place for meets, seminars and concerts.
+
+We are not the only ones using the space, amongst others Bytopia and
+Motmakt meet here, as do Oslo Queer and Oslo Straight Edge concerts,
+in addition Humla lets the place to anyone who can abide by our
+manifest (featured on the web page[1]) for festivals and other
+arrangements.
+
+We've had some chats about Hackspaces before, some even centered
+around the hackspaces design patterns[2]. Some of us are going to the
+Open Congress in Gothenburg next weekend, and there has been talk of a
+c3 peace mission and even a LAN party.
+
+If the interest is there, I suggest we have a Hacktivity nite soonish,
+mid November?
+What do you think, how should we proceed?
+
+Cheers,
+  0K
 
 h3. The merge, or "all your bases belong to us"
 
