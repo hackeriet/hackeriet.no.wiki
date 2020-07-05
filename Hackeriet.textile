@@ -8,7 +8,7 @@ Before Hackeriet even had this name, there was an online initiative with people 
 
 with a certain overlap of members, a pretty cheap rent agreement. Regardless of that Humla as a whole experienced a certain lack of responsibility from the aforementioned groups in the maintenance of the space. The #oslohackerspace hackers were then invited to visit Humla and possibly to use it as a shared space together with the other groups, at the beginning for free.
 
-bq..
+<pre>
 
 [oslospace] hackspace - location available
 Thu Oct 28 23:25:59 CEST 2010
@@ -75,7 +75,7 @@ What do you think, how should we proceed?
 Cheers,
   0K
 
-.p
+</pre>
 
 h3. The merge, or "all your bases belong to us"
 
