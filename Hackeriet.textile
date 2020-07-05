@@ -75,6 +75,8 @@ What do you think, how should we proceed?
 Cheers,
   0K
 
+.p
+
 h3. The merge, or "all your bases belong to us"
 
 The Humla hackers saw in #oslohackerspace the opportunity of revamping the techie spirit of Humla that had somehow got lost in other initiatives that did not have the same focus. The political nature of the Humla project did not scare the hackers from #oslohackerspace, partially because the space was relatively little used, and partially because Humla had control of the whole Hausmania network infrastructure, and was a space that had originally been designed by hackers. Also the situation was favourable for a new organization: there was time to get settled and not be fronted with the need for a solid organization structure yet, while having access to many resources and the freedom to control them without too much responsibility. But there was a certain amount of skepticism around a space with such a strong political identity, in a building with such a different attitude than the one of the introverted nerd, or the academical cryptographer. Some friction had to be taken into account.
