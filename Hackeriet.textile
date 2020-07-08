@@ -1,10 +1,11 @@
 
 h2. Early History
 
-In 2009 Free Society Conference and Nordic Summit was held in IT University, University of Gothenburg, Sweden. It was a weekend conference with 4 tracks. 10:45 on the Saturday, in the room "Torg 2", Karin Kosina (vka kyrah) held a presentation with the title ""Hackerspaces FTW!":https://fscons.org/2009/node/49". In the audience was several people from Oslo. This talk inspired ambitions to start something in Oslo.
+November 14 and 15th 2009 Free Society Conference and Nordic Summit (FSCONS) was held in IT University, University of Gothenburg, Sweden. It was a weekend conference with 4 tracks. 10:45 on the Saturday, in the room "Torg 2", Karin Kosina (vka kyrah) held a presentation with the title ""Hackerspaces FTW!":https://fscons.org/2009/node/49". In the audience was several people from Oslo. This talk inspired ambitions to start something in Oslo.
 
 The talk as presented in the schedule:
-<pre>
+
+<pre><code>
 Hackerspaces are real-life meeting places for creative people to get together to share knowledge,
 explore, learn, tinker with new technologies, socialise, have ideas and make them happen. Our
 vision is to enable people to stop being consumers and start being creators.
@@ -16,9 +17,265 @@ such spaces (see http://hackerspaces.org) and to date there are over 200 of them
 I am going to present the vision of the hackerspaces movement and its social, technological,
 political and economical potential. I will also speak about our experiencing in building up the
 Metalab (our hackerspace in Vienna, which has been operational for over 3 years).
-</pre>
+</code></pre>
 
-The talk was even "recorded on video, available on Vimeo":https://vimeo.com/8689838.
+The talk was even "recorded on video, and is available on Vimeo":https://vimeo.com/8689838.
+
+After this presentation, people pooled their contact network and gathered in an IRC channel on Freenode, #oslohackerspace, this has been kept the channel ever since. A move was at one time discussed, but deemed unproductive.
+
+Also, a mailing-list via google-groups was created, called oslo-hackerspace@googlegroups.com. "Johan Sørensen":johansorensen.com had the first post on this google-group.
+
+A "wiki was also created":https://web.archive.org/web/20091127152411/http://hackerspaces.means.no/.
+
+A founding meeting for an organisation with the name of Makers was held on the IRC channel 2009-12-17.
+These were the minutes from the founding meeting of Makers:
+
+<pre><code>
+Where: #oslohackerspace, Freenode
+
+Final agenda:
+- Approval of the agenda
+- Election of minute/notetaker
+- Bylaws
+- Election of the board
+- Membership register and dues
+
+Present:
+- Marcus Ramberg
+- Tollef Fog Heen (referent)
+- Arnt Richard Johansen
+- Ole Kristian Lien
+- Stig Palmquist
+- Ole Øyvind Hove
+- si2d (XXX)
+- Salve J. Nilsen
+- dukeleto (observatør)
+- Michael (Big-Mama)
+- Atluxity (XXX)
+
+The meeting was held in Norwegian as some of the people present does
+not speak Norwegian.
+
+1. Approval of the agend
+
+The agenda was amended slightly, having election of the board added to
+it.
+
+2. Election of note taker
+
+Tollef Fog Heen took on the job.
+
+3. Bylaws
+
+For the discussion of the bylaws, we based it on the template on
+http://www.bedin.no/cwobjekter/Stiftelsesdokument_forening.rtf,
+amending it, with the discussion points being:
+
+- Name
+- Form of organisation (charity?  for profit/non-profit?  coop?)
+- Goals and purpose
+- Enumeration for both the board and members
+- Number of board members
+- Counting of votes (particularly blank votes)
+- What to do if the organisation is dissolved
+
+Please see the bylaws for the wording the meeting came up with.
+
+4. Election of the board
+
+Ole Kristian Lien, Marcus Ramberg, Michael Mcmillan, Ole Øyvind Hove
+and Hans-Petter Fjeld
+were elected as board members.  As nobody volunteered to stand
+for chairman, the AGM decided to let the board select their own chairman.
+
+5. Membership dues and register
+
+Whoever signs up on the wiki can be a member, we want to keep it
+simple for now.  Membership dues are 200,-/month for regular members,
+100,-/month for students and sponsors can pay whatever they want, but
+get no voting rights.
+</code></pre>
+
+These where the bylaws of Makers as set by the founding meeting:
+
+<pre><code># Vedtekter for Makers
+
+§ 1 Foreningens navn
+
+Foreningens navn er Makers og den ble stiftet 2009-12-17.
+
+§ 2 Formål
+
+Makers' formål er å:
+
+- Være et sted der folk kan gå for å leke med teknologi, skape og
+ samarbeide, i Oslo
+- Være en partipolitisk og teknologinøytral organisasjon som fremmer
+ kreativitet og åpenhetskultur.
+- Være en egalitær organisasjon der avgjørelser tas av de som er
+ villige til å gjøre jobben.
+
+§ 3 Juridisk person
+
+Foreningen er selveiende og en frittstående juridisk person med
+upersonlig og begrenset ansvar for gjeld.
+
+§ 4 Medlemmer
+
+Alle som støtter foreningens formål og betaler medlemskontigent kan
+være medlem.
+
+§ 5 Stemmerett og valgbarhet
+
+Alle medlemmer har stemmerett og er valgbare til tillitsverv i foreningen.
+
+§ 6 Kontingent
+
+Kontingenten fastsettes av årsmøtet og betales forskuddsvis.
+
+Medlemmer som skylder kontingent for mer enn ett år, har ikke
+stemmerett eller andre rettigheter, og kan av styret strykes som
+medlem av foreningen. Strykes et medlem, kan det ikke tas opp igjen
+før skyldig kontingent er betalt.
+
+
+§ 7 Tillitsvalgtes godtgjørelse
+
+Tillitsvalgte skal ikke motta honorar for sine verv utover refusjon
+for faktiske, dokumenterte utgifter.  Tapt arbeidsfortjeneste regnes
+ikke som utgift.
+
+§ 8 Årsmøte
+
+Årsmøtet, som holdes hvert år i april måned, er foreningens høyeste myndighet.
+
+Årsmøtet innkalles av styret med minst 1 måneds varsel, direkte til
+medlemmene og/eller ved kunngjøring i pressen. Forslag som skal
+behandles på årsmøtet skal være sendt til styret senest 2 uker før
+årsmøtet. Fullstendig saksliste må være tilgjengelig for medlemmene
+senest 1 uke før årsmøtet.
+
+Alle medlemmer har adgang til årsmøtet. Årsmøtet kan invitere andre
+personer og/eller media til å være til stede.
+
+Årsmøtet er vedtaksført med det antall stemmeberettigede medlemmer som
+møter. Ingen har mer enn én stemme, og stemmegivning kan ikke skje ved
+fullmakt.
+
+På årsmøtet kan ikke behandles forslag om vedtektsendring som ikke er
+oppført på sakslisten senest 1 uke før årsmøtet. Andre saker kan
+behandles og avgjøres når 2/3 av de fremmøtte krever det. Slik
+beslutning kan bare tas i forbindelse med godkjenning av sakslisten.
+
+
+§ 9 Ledelse av årsmøtet
+
+Årsmøtet ledes av valgt ordstyrer. Ordstyreren behøver ikke å være
+medlem av foreningen.
+
+§ 10 Stemmegivning på årsmøtet
+
+Med mindre annet er bestemt skal et vedtak for å være gyldig være
+truffet med alminnelig flertall av de avgitte stemmene. Blanke stemmer
+skal anses som avgitt.
+
+Valg foregår skriftlig hvis det foreligger mer enn ett forslag. Bare
+foreslåtte kandidater kan føres opp på stemmeseddelen. Skal flere
+velges ved samme avstemming, må stemmesedlene inneholde det antall
+forskjellige kandidater som det skal velges ved vedkommende
+avstemming. Stemmesedler som er blanke, eller som inneholder ikke
+foreslåtte kandidater, eller annet antall kandidater enn det som skal
+velges, teller ikke, og stemmene anses som blanke.
+
+Når et valg foregår enkeltvis og en kandidat ikke oppnår mer enn
+halvparten av de oppgitte stemmene, foretas bundet omvalg mellom de to
+kandidatene som har oppnådd flest stemmer. Er det ved omvalg
+stemmelikhet, avgjøres valget ved loddtrekning.
+
+Når det ved valg skal velges flere ved en avstemming, må alle for å
+anses valgt ha mer enn halvparten av de avgitte stemmene. Dette
+gjelder ikke ved valg av vararepresentanter. Hvis ikke tilstrekkelig
+mange kandidater har oppnådd dette i første omgang, anses de valgt som
+har fått mer enn halvparten av stemmene. Det foretas så bundet omvalg
+mellom de øvrige kandidatene, og etter denne avstemmingen anses de
+valgt som har fått flest stemmer. Er det ved omvalg stemmelikhet,
+avgjøres valget ved loddtrekning.
+
+§ 11 Årsmøtets oppgaver
+
+Årsmøtet skal:
+
+1. Behandle styrets årsmelding
+
+2. Behandle Makers' regnskap i revidert stand
+
+3. Behandle innkomne forslag
+
+4. Fastsette kontingent
+
+5. Vedta Makers' budsjett
+
+6. Velge:
+
+     a) Styremedlemmer
+
+     b) Revisor og dennes stedfortreder
+
+§ 12 Ekstraordinære årsmøter
+
+Ekstraordinære årsmøter holdes når styret bestemmer det, eller minst
+en tredjedel av de stemmeberettigede medlemmene krever det.
+
+Det innkalles på samme måte som for ordinære årsmøter, med minst 14
+dagers varsel.
+
+Ekstraordinært årsmøte kan bare behandle og ta avgjørelse i de sakene
+som er kunngjort i innkallingen.
+
+§ 13 Styret
+
+Foreningen ledes av et styre på mellom 4 og 6 medlemmer. Styret er
+høyeste myndighet mellom årsmøtene.
+
+Styret skal:
+
+1. Iverksette årsmøtets bestemmelser.
+
+     2. Oppnevne etter behov komiteer/utvalg/personer for spesielle
+        oppgaver og utarbeide instruks for disse.
+
+     3. Administrere og føre nødvendig kontroll med foreningens
+        økonomi i henhold til de til enhver tid gjeldende instrukser
+        og bestemmelser.
+
+4. Representere foreningen utad.
+
+Styret skal holde møte når et flertall av styremedlemmene forlanger
+det.
+
+Styret er vedtaksført når et flertall av styrets medlemmer er til
+stede. Vedtak fattes med flertall av de avgitte stemmene. Ved
+stemmelikhet teller møtelederens stemme dobbelt.
+
+§ 14 Vedtektsendring
+
+Endringer i disse vedtekter kan bare foretas på ordinært eller
+ekstraordinært årsmøte etter å ha vært på sakslisten, og det kreves
+2/3 flertall av de avgitte stemmene.
+
+§ 15 Oppløsning
+
+Oppløsning av Makers kan bare behandles på ordinært årsmøte. Blir
+oppløsning vedtatt med minst 2/3 flertall, innkalles ekstraordinært
+årsmøte 3 måneder senere.
+
+Sammenslutning med andre foreninger anses ikke som oppløsning.  Vedtak
+om sammenslutning og nødvendige vedtektsendringer i tilknytning til
+dette treffes i samsvar med bestemmelsene om vedtektsendring, jfr. §14
+15.
+</code></pre>
+
+Marcus Ramberg, then director and lead developer of Nordaaker, graciously made conference rooms available for the upstarting hackerspace at "Nordaaker Coworking":https://web.archive.org/web/20100202024428/http://nordaaker.no/wiki/Coworking. A physical startup meeting was organized 2010-04-21.
 
 Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) who identified and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. They had some meetings in different locations around town in Oslo as early as 2009. They identified themselves as "Makers.no":https://web.archive.org/web/20101219025656/http://makers.no/ The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
 
