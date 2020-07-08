@@ -1,6 +1,21 @@
 
 h2. Early History
 
+In 2009 Free Society Conference and Nordic Summit was held in IT University, University of Gothenburg, Sweden. It was a weekend conference with 4 tracks. 10:45 on the Saturday, in the room "Torg 2", Karin Kosina (vka kyrah) held a presentation with the title ""Hackerspaces FTW!":https://fscons.org/2009/node/49". In the audience was several people from Oslo. This talk inspired ambitions to start something in Oslo.
+
+The talk as presented in the schedule:
+<pre>
+Hackerspaces are real-life meeting places for creative people to get together to share knowledge, explore, learn, tinker with new technologies, socialise, have ideas and make them happen. Our vision is to enable people to stop being consumers and start being creators.
+
+Online collaboration is a Good Thing, but there is a very special dynamic that happens when people from different backgrounds get together in a physical space. There is a global movement to establish such spaces (see http://hackerspaces.org) and to date there are over 200 of them world-wide!
+
+I am going to present the vision of the hackerspaces movement and its social, technological, political and economical potential. I will also speak about our experiencing in building up the Metalab (our hackerspace in Vienna, which has been operational for over 3 years).
+</pre>
+
+The talk was even recorded on video:
+<div style="padding:80% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/8689838" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+<p><a href="https://vimeo.com/8689838">Hackerspaces FTW! - Karin Kosina vka kyrah (FSCONS 2009)</a> from <a href="https://vimeo.com/fscons">FSCONS</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+
 Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) who identified and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. They had some meetings in different locations around town in Oslo as early as 2009. They identified themselves as "Makers.no":https://web.archive.org/web/20101219025656/http://makers.no/ The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
 
 "Bytopia":https://bytopia.no
