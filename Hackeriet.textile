@@ -23,7 +23,7 @@ The talk was even "recorded and is still available on Vimeo":https://vimeo.com/8
 
 After this presentation, people pooled their contact network and gathered in an IRC channel on Freenode, #oslohackerspace, this has been kept the channel ever since. A move was at one time discussed, but deemed unproductive.
 
-Also, a mailing-list via google-groups was created, called oslo-hackerspace@googlegroups.com. "Johan Sørensen":johansorensen.com had the first post on this google-group.
+Also, a mailing-list via google-groups was created, called oslo-hackerspace@googlegroups.com.
 
 A "wiki was also created":https://web.archive.org/web/20091127152411/http://hackerspaces.means.no/.
 
@@ -48,7 +48,7 @@ Makers' formål er å:
  villige til å gjøre jobben.
 </code></pre>
 
-More about this is possible to read in the [[vedtekter]] of Hackeriet, still faithful to the original for makers, despite the new name.
+More about this is possible to read in the [[vedtekter]] section of Hackeriet wiki, still faithful to the original for makers, despite the new name.
 
 Marcus Ramberg, then director and lead developer of Nordaaker, graciously made conference rooms available for the upstarting hackerspace at "Nordaaker Coworking":https://web.archive.org/web/20100202024428/http://nordaaker.no/wiki/Coworking. A physical startup meeting was organized 2010-04-21.
 
