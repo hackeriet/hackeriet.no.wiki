@@ -1,7 +1,7 @@
 
 h2. Early History
 
-November 14 and 15th 2009 Free Society Conference and Nordic Summit (FSCONS) was held in IT University, University of Gothenburg, Sweden. It was a weekend conference with 4 tracks. 10:45 on the Saturday, in the room "Torg 2", "Karin Kosina (aka kyrah)":https://twitter.com/kyrah held a presentation with the title "Hackerspaces FTW!":https://fscons.org/2009/node/49". In the audience was several people from Oslo. This talk inspired ambitions to start something in Oslo.
+November 14 and 15th 2009 Free Society Conference and Nordic Summit (FSCONS) was held in IT University, University of Gothenburg, Sweden. It was a weekend conference with 4 tracks. 10:45 on the Saturday, in the room "Torg 2", "Karin Kosina (aka kyrah)":https://twitter.com/kyrah held a presentation with the title ""Hackerspaces FTW!":https://fscons.org/2009/node/49". In the audience was several people from Oslo. This talk inspired ambitions to start something in Oslo.
 
 The talk as presented in the schedule:
 
