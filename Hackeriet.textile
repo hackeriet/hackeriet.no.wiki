@@ -28,75 +28,7 @@ Also, a mailing-list via google-groups was created, called oslo-hackerspace@goog
 A "wiki was also created":https://web.archive.org/web/20091127152411/http://hackerspaces.means.no/.
 
 A founding meeting for an organisation with the name of Makers was held on the IRC channel 2009-12-17.
-These were the minutes from the founding meeting of Makers:
-
-<pre><code>
-Where: #oslohackerspace, Freenode
-
-Final agenda:
-- Approval of the agenda
-- Election of minute/notetaker
-- Bylaws
-- Election of the board
-- Membership register and dues
-
-Present:
-- Marcus Ramberg
-- Tollef Fog Heen (referent)
-- Arnt Richard Johansen
-- Ole Kristian Lien
-- Stig Palmquist
-- Ole Øyvind Hove
-- si2d (XXX)
-- Salve J. Nilsen
-- dukeleto (observatør)
-- Michael (Big-Mama)
-- Atluxity (XXX)
-
-The meeting was held in Norwegian as some of the people present does
-not speak Norwegian.
-
-1. Approval of the agend
-
-The agenda was amended slightly, having election of the board added to
-it.
-
-2. Election of note taker
-
-Tollef Fog Heen took on the job.
-
-3. Bylaws
-
-For the discussion of the bylaws, we based it on the template on
-http://www.bedin.no/cwobjekter/Stiftelsesdokument_forening.rtf,
-amending it, with the discussion points being:
-
-- Name
-- Form of organisation (charity?  for profit/non-profit?  coop?)
-- Goals and purpose
-- Enumeration for both the board and members
-- Number of board members
-- Counting of votes (particularly blank votes)
-- What to do if the organisation is dissolved
-
-Please see the bylaws for the wording the meeting came up with.
-
-4. Election of the board
-
-Ole Kristian Lien, Marcus Ramberg, Michael Mcmillan, Ole Øyvind Hove
-and Hans-Petter Fjeld
-were elected as board members.  As nobody volunteered to stand
-for chairman, the AGM decided to let the board select their own chairman.
-
-5. Membership dues and register
-
-Whoever signs up on the wiki can be a member, we want to keep it
-simple for now.  Membership dues are 200,-/month for regular members,
-100,-/month for students and sponsors can pay whatever they want, but
-get no voting rights.
-</code></pre>
-
-These where the bylaws of Makers as set by the founding meeting:
+This is an extract from the bylaws of Makers as set by the founding meeting:
 
 <pre><code># Vedtekter for Makers
 
@@ -114,170 +46,15 @@ Makers' formål er å:
  kreativitet og åpenhetskultur.
 - Være en egalitær organisasjon der avgjørelser tas av de som er
  villige til å gjøre jobben.
-
-§ 3 Juridisk person
-
-Foreningen er selveiende og en frittstående juridisk person med
-upersonlig og begrenset ansvar for gjeld.
-
-§ 4 Medlemmer
-
-Alle som støtter foreningens formål og betaler medlemskontigent kan
-være medlem.
-
-§ 5 Stemmerett og valgbarhet
-
-Alle medlemmer har stemmerett og er valgbare til tillitsverv i foreningen.
-
-§ 6 Kontingent
-
-Kontingenten fastsettes av årsmøtet og betales forskuddsvis.
-
-Medlemmer som skylder kontingent for mer enn ett år, har ikke
-stemmerett eller andre rettigheter, og kan av styret strykes som
-medlem av foreningen. Strykes et medlem, kan det ikke tas opp igjen
-før skyldig kontingent er betalt.
-
-
-§ 7 Tillitsvalgtes godtgjørelse
-
-Tillitsvalgte skal ikke motta honorar for sine verv utover refusjon
-for faktiske, dokumenterte utgifter.  Tapt arbeidsfortjeneste regnes
-ikke som utgift.
-
-§ 8 Årsmøte
-
-Årsmøtet, som holdes hvert år i april måned, er foreningens høyeste myndighet.
-
-Årsmøtet innkalles av styret med minst 1 måneds varsel, direkte til
-medlemmene og/eller ved kunngjøring i pressen. Forslag som skal
-behandles på årsmøtet skal være sendt til styret senest 2 uker før
-årsmøtet. Fullstendig saksliste må være tilgjengelig for medlemmene
-senest 1 uke før årsmøtet.
-
-Alle medlemmer har adgang til årsmøtet. Årsmøtet kan invitere andre
-personer og/eller media til å være til stede.
-
-Årsmøtet er vedtaksført med det antall stemmeberettigede medlemmer som
-møter. Ingen har mer enn én stemme, og stemmegivning kan ikke skje ved
-fullmakt.
-
-På årsmøtet kan ikke behandles forslag om vedtektsendring som ikke er
-oppført på sakslisten senest 1 uke før årsmøtet. Andre saker kan
-behandles og avgjøres når 2/3 av de fremmøtte krever det. Slik
-beslutning kan bare tas i forbindelse med godkjenning av sakslisten.
-
-
-§ 9 Ledelse av årsmøtet
-
-Årsmøtet ledes av valgt ordstyrer. Ordstyreren behøver ikke å være
-medlem av foreningen.
-
-§ 10 Stemmegivning på årsmøtet
-
-Med mindre annet er bestemt skal et vedtak for å være gyldig være
-truffet med alminnelig flertall av de avgitte stemmene. Blanke stemmer
-skal anses som avgitt.
-
-Valg foregår skriftlig hvis det foreligger mer enn ett forslag. Bare
-foreslåtte kandidater kan føres opp på stemmeseddelen. Skal flere
-velges ved samme avstemming, må stemmesedlene inneholde det antall
-forskjellige kandidater som det skal velges ved vedkommende
-avstemming. Stemmesedler som er blanke, eller som inneholder ikke
-foreslåtte kandidater, eller annet antall kandidater enn det som skal
-velges, teller ikke, og stemmene anses som blanke.
-
-Når et valg foregår enkeltvis og en kandidat ikke oppnår mer enn
-halvparten av de oppgitte stemmene, foretas bundet omvalg mellom de to
-kandidatene som har oppnådd flest stemmer. Er det ved omvalg
-stemmelikhet, avgjøres valget ved loddtrekning.
-
-Når det ved valg skal velges flere ved en avstemming, må alle for å
-anses valgt ha mer enn halvparten av de avgitte stemmene. Dette
-gjelder ikke ved valg av vararepresentanter. Hvis ikke tilstrekkelig
-mange kandidater har oppnådd dette i første omgang, anses de valgt som
-har fått mer enn halvparten av stemmene. Det foretas så bundet omvalg
-mellom de øvrige kandidatene, og etter denne avstemmingen anses de
-valgt som har fått flest stemmer. Er det ved omvalg stemmelikhet,
-avgjøres valget ved loddtrekning.
-
-§ 11 Årsmøtets oppgaver
-
-Årsmøtet skal:
-
-1. Behandle styrets årsmelding
-
-2. Behandle Makers' regnskap i revidert stand
-
-3. Behandle innkomne forslag
-
-4. Fastsette kontingent
-
-5. Vedta Makers' budsjett
-
-6. Velge:
-
-     a) Styremedlemmer
-
-     b) Revisor og dennes stedfortreder
-
-§ 12 Ekstraordinære årsmøter
-
-Ekstraordinære årsmøter holdes når styret bestemmer det, eller minst
-en tredjedel av de stemmeberettigede medlemmene krever det.
-
-Det innkalles på samme måte som for ordinære årsmøter, med minst 14
-dagers varsel.
-
-Ekstraordinært årsmøte kan bare behandle og ta avgjørelse i de sakene
-som er kunngjort i innkallingen.
-
-§ 13 Styret
-
-Foreningen ledes av et styre på mellom 4 og 6 medlemmer. Styret er
-høyeste myndighet mellom årsmøtene.
-
-Styret skal:
-
-1. Iverksette årsmøtets bestemmelser.
-
-     2. Oppnevne etter behov komiteer/utvalg/personer for spesielle
-        oppgaver og utarbeide instruks for disse.
-
-     3. Administrere og føre nødvendig kontroll med foreningens
-        økonomi i henhold til de til enhver tid gjeldende instrukser
-        og bestemmelser.
-
-4. Representere foreningen utad.
-
-Styret skal holde møte når et flertall av styremedlemmene forlanger
-det.
-
-Styret er vedtaksført når et flertall av styrets medlemmer er til
-stede. Vedtak fattes med flertall av de avgitte stemmene. Ved
-stemmelikhet teller møtelederens stemme dobbelt.
-
-§ 14 Vedtektsendring
-
-Endringer i disse vedtekter kan bare foretas på ordinært eller
-ekstraordinært årsmøte etter å ha vært på sakslisten, og det kreves
-2/3 flertall av de avgitte stemmene.
-
-§ 15 Oppløsning
-
-Oppløsning av Makers kan bare behandles på ordinært årsmøte. Blir
-oppløsning vedtatt med minst 2/3 flertall, innkalles ekstraordinært
-årsmøte 3 måneder senere.
-
-Sammenslutning med andre foreninger anses ikke som oppløsning.  Vedtak
-om sammenslutning og nødvendige vedtektsendringer i tilknytning til
-dette treffes i samsvar med bestemmelsene om vedtektsendring, jfr. §14
-15.
 </code></pre>
+
+More about this is possible to read in the actual [[vedtekter]]
 
 Marcus Ramberg, then director and lead developer of Nordaaker, graciously made conference rooms available for the upstarting hackerspace at "Nordaaker Coworking":https://web.archive.org/web/20100202024428/http://nordaaker.no/wiki/Coworking. A physical startup meeting was organized 2010-04-21.
 
-Before Hackeriet even had this name, there was an online initiative with people from NUUG (Norwegian Unix User Group) who identified and other local organizations that had started the #oslohackerspace IRC channel on the Freenode servers. They had some meetings in different locations around town in Oslo as early as 2009. They identified themselves as "Makers.no":https://web.archive.org/web/20101219025656/http://makers.no/ The name itself of the IRC channel expressed the desire to have a stable place to meet each other. Since the [[Humla]] initiative had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
+So up to this point, the organization identified itself as "Makers.no":https://web.archive.org/web/20101219025656/http://makers.no/
+
+But as the name itself of the IRC channel expressed, the desire to have a stable place offering more opportunities brought the [[Humla]] initiative in the picture. Humla had such place and an interest in the hacker culture (the "Linuxbrigaden" subgroup managed the network), and since Humla had lost a core group identifying with the space itself, some hackers from Humla popped up in the IRC #oslohackerspace channel. Part of the challenge #oslohackerspace was facing in the search for a stable location was also of financial nature, because renting a space in the center of town was expensive. Humla at that time had different groups using the space, as:
 
 "Bytopia":https://bytopia.no
 "Motmakt":https://web.archive.org/web/20110724181746/http://motmakt.no/
@@ -354,15 +131,9 @@ Cheers,
 
 h3. The merge, or "all your bases belong to us"
 
-The Humla hackers saw in #oslohackerspace the opportunity of revamping the techie spirit of Humla that had somehow got lost in other initiatives that did not have the same focus. The political nature of the Humla project did not scare the hackers from #oslohackerspace, partially because the space was relatively little used, and partially because Humla had control of the whole Hausmania network infrastructure, and was a space that had originally been designed by hackers. Also the situation was favourable for a new organization: there was time to get settled and not be fronted with the need for a solid organization structure yet, while having access to many resources and the freedom to control them without too much responsibility. But there was a certain amount of skepticism around a space with such a strong political identity, in a building with such a different attitude than the one of the introverted nerd, or the academical cryptographer. Some friction had to be taken into account.
+The Humla hackers saw in #oslohackerspace the opportunity of revamping the techie spirit of Humla that had somehow got lost in other initiatives that did not have the same focus. The political nature of the Humla project did not scare the hackers from Makers.no, partially because the space was relatively little used, and partially because Humla had control of the whole Hausmania network infrastructure, and was a space that had originally been designed by hackers. Also the situation was favourable for a new organization: there was time to get settled and not be fronted with the need for a solid financial solution yet, while having access to many resources and the freedom to control them without too much responsibility. But there was a certain amount of skepticism around a space with such a strong political identity, in a building with such a different attitude than the one of the introverted nerd, or the academical cryptographer. Some friction had to be taken into account.
 
 There was a clear difference in thinking about structure and organization, as Humla reclaimed a flat structured organization without leaders and without a clear delegation of responsibilities. On the other hand Humla barely managed to make ends meet with paying the rent and keeping the space minimally functional. Humla was actually not Humla anymore, since there was no group in the space that actually identified with that name. Humla had become an umbrella for different politically active groups that used the space for meetings and planning of political actions that took place elsewhere. None of the groups using the space at the time did actually paid their share of the rent regularly, and no member of any group using the space was asked to contribute economically either. In some way the ideological integrity of the Humla heritage had become so heavy, and the attitude in some way so intellectual that the organization did not manage to get down to earth and pay the rent, or mantain the space consistently. While the hackers from #oslohackerspace started to take control of the infrastructure and increasingly use the space, the other groups happily delegated their responsibilities, mostly because of the nature of their activities had become detached from that physical space. The friction between the new group of hackers and the other projects existed, and the coexistance in the space wasn't always easy, but really no other group was interested in the very room, except the hackers. It was just a matter of time.
 
 The 29th of June 2011, Hackeriet got its name.
 
-* Mini festival
-* Workshops
-
-<date> the other groups using the space were asked to leave. There was no oppostion and the split was long expected, since the hackers wanted and deserved the space more than any other group.
-
-h2. The 
