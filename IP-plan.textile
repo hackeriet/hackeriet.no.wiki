@@ -46,6 +46,7 @@ This network is used for management of infrastructure like switches, routers and
 | 10.0.23.14 | no | pit-sw | Cisco 3560E nettlaug / hackeriet mgmt pw. |
 | 10.0.23.15 | no | brocade-sw | testsvitsj |
 | 10.0.23.16 | no | hole-sw (lo0) | Cisco 3560 | server rack |
+| 10.0.23.17 | no | hack-tor2-sw | HP 1810-24G  | server rack 2 |
 
 h3. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | pit-sw |
 
