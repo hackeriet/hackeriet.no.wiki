@@ -124,7 +124,7 @@ babel.hackeriet.no runs a NAT64 and DNS64 service. Clients on this vlan needing 
 
 h3. vlan230 | 10.0.230.0/24 | 2a02:ed06:230:/64 | mgmt,hackeriet | pit-sw |
 
-| 10.0.120.10 | - | hp pdu (needs to be renumbered)|
+| 10.0.230.10 | - | hackeriet-pdu - the HP PDU in rack one
 
 vlan230 is the IPMI/BMC network.
 
