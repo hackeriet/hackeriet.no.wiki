@@ -21,7 +21,7 @@ h2. Who can be a member?
 h2. What to do as a new member?
 
 * come up with a good nickname for yourself
-* jump on our IRC server, because that's where the buzz is ( #oslohackerspace @ chat.freenode.net and matrix.org ). Consider following up 24/7 in a shell/muxer!
+* jump on our IRC server, because that's where the buzz is ( #oslohackerspace @ irc.libera.chat ). Consider following up 24/7 in a shell/muxer!
 * get a membership card and a key to the building. Don't be shy, you should get those ASAP.
 * come and use the space whenever you have time and will, you don't need anyone to do it.
 * put a server or a pi in the [[nettlaug]] server room and get your dedicated IP-address.
