@@ -6,7 +6,7 @@ When the network is down in the cellar, we should send a message or phone people
 
 Note: these people don't read email too often. Don't expect them to. Sometimes is so much better to send an SMS. Specify that you are from Hackeriet. Use simple language.
 
-* Ping #oslohackerspace @ chat.freenode.net upon incidents - it will act as war room.
+* Ping #oslohackerspace @ irc.libera.chat upon incidents - it will act as war room.
 
 [[Hausmania]].
 
