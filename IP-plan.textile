@@ -78,7 +78,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.213 | - | alex-priv.hackeriet.no (capitol) |
 | 185.35.202.214 | 2a02:ed06::214 2a02:ed06::f00b:39ff:fec5:9585 2a02:ed06::f00b:39ff:fec5:9586  | login.hackeriet.no (bezaban) |
 | 185.35.202.215 | 2a02:ed06::215 og 2a02:ed06:beef:beef::1 | vpn.hackeriet.no (head) |
-| 185.35.202.216 | 2a02:ed06::216 | konrad.hackeriet.no (kbeckmann) |
+| 185.35.202.216 | 2a02:ed06::216 | mail.hackeriet.no (capitol) |
 | 185.35.202.217 | 2a02:ed06::217 | pris.hackeriet.no (fnords) |
 | 182.35.202.218 | 2a02:ed06::218 | chat.hackeriet.no ("nixops":https://github.com/hackeriet/nixops) |
 | 185.35.202.219 | 2a02:ed06::119  2a02:ed06::4b6f:f144:35db:7605| saturn.hackeriet.no (bezaban) |
