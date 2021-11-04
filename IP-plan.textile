@@ -63,7 +63,6 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.196 | 2a02:ed06::196 | fr30n.hackeriet.no |
 | 185.35.202.197 | 2a02:ed06::197 | nux.hackeriet.no ("nixops":https://github.com/hackeriet/nixops) |
 | 185.35.202.199 | ... | mulder vm (atluxity) |
-| 185.35.202.200 | 2a02:ed06::200 | tepewqukumatz.hackeriet.no (huayra) |
 | 185.35.202.201 | 2a02:ed06::201 | bane.hackeriet.no (atluxity) |
 | 185.35.202.202 | 2a02:ed06::202 | blade.hackeriet.no |
 | 185.35.202.203 | 2a02:ed06::203 | host006.hackeriet.no (capitol) |
@@ -101,13 +100,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.238 | no ipv6 | hausmania ext |
 | 185.35.202.239 | no ipv6 | customer V behind gi0/41 on pit-sw |
 | 185.35.202.240/28 (.240-.254) | | <strike>VPN/NAT-scope (RESERVED)</strike> |
-| 185.35.202.240 | 2a02:ed06::240 | ukuxkaj.hackeriet.no (huayra) |
-| 185.35.202.241 | 2a02:ed06::241 | vucubhunahpu.hackeriet.no (huayra) |
 | 185.35.202.242 | 2a02:ed06::242 | neo.hackeriet.no (sshow) |
-| 185.35.202.245 | 2a02:ed06::245 | hunahpu.hackeriet.no (huayra) |
-| 185.35.202.246 | 2a02:ed06::246 | hunbatz.hackeriet.no (huayra) |
-| 185.35.202.250 | 2a02:ed06::250 | ukuxulew.hackeriet.no (huayra) |
-| 185.35.202.251 | 2a02:ed06::251 | ixbalanque.hackeriet.no (huayra) |
 | 185.35.202.252 | 2a02:ed06::252 | aleksei.hackeriet.no (aleksei) |
 | 185.35.202.254 |  2a02:ed06::254 | m00n.hackeriet.no (new nat gw) |
 | | 2a02:ed06::2039 | backup.hackeriet.no (capitol) |
