@@ -4,11 +4,13 @@ h2. HUMLA is defunct as of 2015. Please see [[Hackeriet]].
 
 h2. Preface
 
-Humla was the project preceeding Hackeriet, using the same space, and having some ideas in common with Hackeriet. Regardless of the differences, Hackeriet has originated by the Humla initiative, that identified its new direction in the hackers ( at the time Hackeriet did not have a space or a name ), and invited them to use and later to take over the space. The name "Humla" regularly reappears as a referral to the main room of Hackeriet, and when relating to older hausmaniacs. 
+Humla was the project preceeding Hackeriet, using the same space, and having some ideas in common with Hackeriet. Regardless of the differences, Hackeriet has originated by the Humla initiative, that identified its new direction in the hackers ( at the time Hackeriet did not have a space or a name ), and invited them to use and later to take over the space. The name "Humla" regularly reappears as a referral to the main room of Hackeriet, and when relating to older hausmaniacs.
 
 h2. Historical Notes
 
-Humla became a project as early as 2003-4, but got structured into something concrete in 2005. The connection with the hacker culture has always been there: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The original Humla members had been involved in hackerspaces in Amsterdam and Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Hackmeeting.org, Autistici.org and Indymedia.org. Other members added up from the local radical network in Oslo, coming from other experiences like: Adbusters.no, Spis de Rike filmklubb, Rød Ungdom, Radio Nova, Radiorakel. This ethereogeneous group got to grow and prosper an later fractioned into different initiatives that later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no. And of course, the one and only still using the space, Hackeriet.no 
+Humla became a project as early as 2003-4, with the name "Humla kultur og revolusjon verkstedet", and functioning as a social library and lounging common room for eating and socializing.
+The room management became structured into something concrete in 2005.
+The connection with the hacker culture then began: Humla took inspiration from the hacker scene of the late 90 early 2000, that was radically political and interleaved with the anti-globalization movement and the anarchist community. The original Humla members had been involved in hackerspaces in Amsterdam and Milano, and had links with: ASCII / PUSCII (Netherlands), LOA / Reload (Milano), Chainworkers (Milano), Hackmeeting.org, Autistici.org and Indymedia.org. Other members added up from the local radical network in Oslo, coming from other experiences like: Adbusters.no, Spis de Rike filmklubb, Rød Ungdom, Radio Nova, Radiorakel. This ethereogeneous group got to grow and prosper an later fractioned into different initiatives that later found a new home and indipendent direction in these projects: Bytopia.no, Motmakt.no, Planka.no, Oslo Queer, Radikalportal.no. And of course, the one and only still using the space, Hackeriet.no
 
 
 h2. The hacker wing of Humla, what did they do?
@@ -32,9 +34,9 @@ Most other groups used the space as a meeting room and a headquarter for initiat
 
 h3. The 2007 Trans Hack Meeting
 
-Inspired by the "transnational hacker meeting organized in Pula in 2004":http://twiki.pula.org/Transhackmeeting/WebHome a new edition was organized in 2007 in Oslo. Hackers from Italy and the Netherlands converged for a 3 days event. Hausmania provided simple lodging in the "himmelrom" at the top floor. 
+Inspired by the "transnational hacker meeting organized in Pula in 2004":http://twiki.pula.org/Transhackmeeting/WebHome a new edition was organized in 2007 in Oslo. Hackers from Italy and the Netherlands converged for a 3 days event. Hausmania provided simple lodging in the "himmelrom" at the top floor.
 
-"Link to the invitation on Indymedia UK":https://www.indymedia.org.uk/en/2007/03/363919.html 
+"Link to the invitation on Indymedia UK":https://www.indymedia.org.uk/en/2007/03/363919.html
 "A short report from the blog of Alan Toner":https://knowfuture.wordpress.com/2007/06/25/transhackmeeting-in-oslo/
 
 h3. Political hackers, WHY?
