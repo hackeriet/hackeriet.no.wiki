@@ -17,3 +17,4 @@ Process:
 
 * [@kiloreven](https://github.com/kiloreven) - 1.5k NOK
 * [@torvald](github.com/torvald/) - 808 NOK
+* [@bernes1](github.com/bernes1/) - 404 NOK
