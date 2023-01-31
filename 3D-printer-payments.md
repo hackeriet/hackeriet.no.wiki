@@ -16,3 +16,4 @@ Process:
 ## Hall of Fame - 3DP contributors 🎉
 
 * [@kiloreven](https://github.com/kiloreven) - 1.5k NOK
+* [@torvald](github.com/torvald/) - 808 NOK
