@@ -19,3 +19,4 @@ Process:
 * [@torvald](github.com/torvald/) - 808 NOK
 * [@bernes1](github.com/bernes1/) - 404 NOK
 * [@wayphinder](https://github.com/wayphinder) 1337 NOK
+* [@heplaphon](heplaphon.com) 2k (paid later)
