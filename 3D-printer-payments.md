@@ -1,4 +1,4 @@
-## Deadline: 14th of February
+## Deadline: 14th of February, 2023
 
 [@kiloreven](https://github.com/kiloreven) ordered a 3D printer from Prusa in November, and now the time has come to make up the accounts.
 
