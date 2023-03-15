@@ -24,3 +24,4 @@ Process:
 * [@fnords](https://github.com/fnords) - 2k NOK
 * [@atluxity](https://github.com/atluxity) - 500 NOK
 * sgo - 429 NOK
+* [@mamikk](https://github.com/mamikk) - 404 NOK
