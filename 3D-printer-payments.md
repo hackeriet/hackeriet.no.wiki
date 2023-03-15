@@ -21,3 +21,4 @@ Process:
 * [@wayphinder](https://github.com/wayphinder) 1337 NOK
 * [@heplaphon](heplaphon.com) 2k (paid later)
 * [@erif](github.com/Erif8deeps) 418 NOK (paid later)
+* [@fnords](https://github.com/fnords) - 2k NOK
