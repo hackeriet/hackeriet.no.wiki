@@ -4,3 +4,7 @@ Hackeriet have been issued the call sign **LA1HAX**
 Hackeriet has the following ham members:
 * atluxity - LA9STA
 * fnords - LB2AH
+
+## wannabe Hams
+We are looking at establishing a study group of sorts sometime during 2023 for folks interested in maybe becoming a ham, add yourself to the list:
+* widrone 
