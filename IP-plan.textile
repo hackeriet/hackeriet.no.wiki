@@ -106,6 +106,8 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.243 | 2a02:ed06::243 | fw-nerox.hackeriet.no (nerox) |
 | 185.35.202.244 | 2a02:ed06::244 | pepperoni.hackeriet.no (ducky) |
 | 185.35.202.245 | 2a02:ed06::245 | planar.hackeriet.no (head) |
+| 185.35.202.246 | 2a02:ed06::246 | atl.hackeriet.no (wayphinder) |
+| 185.35.202.247 | 2a02:ed06::247 | utedo.lekvam.no (torvald) | 
 | 185.35.202.252 | 2a02:ed06::252 | aleksei.hackeriet.no (aleksei) |
 | 185.35.202.253 | 2a02:ed06::253 | bergh.hackeriet.no (bergh) |
 | 185.35.202.254 |  2a02:ed06::254 | m00n.hackeriet.no (new nat gw) |
