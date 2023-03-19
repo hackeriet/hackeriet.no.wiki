@@ -23,5 +23,6 @@ Process:
 * [@erif](github.com/Erif8deeps) 418 NOK (paid later)
 * [@fnords](https://github.com/fnords) - 2k NOK
 * [@atluxity](https://github.com/atluxity) - 500 NOK
+* widrone - 503 kr
 * sgo - 429 NOK
 * [@mamikk](https://github.com/mamikk) - 404 NOK
