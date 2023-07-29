@@ -21,3 +21,8 @@ Blocked by pinball-machine. Not measured.
 * 2cm border. Missing top edge.
 * 56cm height
 * 146cm width
+
+# Suggested uses
+
+## Artwork
+Print out pretty/inspiring/atmospheric artwork in high quality from a high quality printer and display it. Rotate on art every 6months perhaps?
