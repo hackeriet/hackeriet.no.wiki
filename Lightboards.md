@@ -26,3 +26,9 @@ Blocked by pinball-machine. Not measured.
 
 ## Artwork
 Print out pretty/inspiring/atmospheric artwork in high quality from a high quality printer and display it. Rotate on art every 6months perhaps?
+
+Ofc respecting artists rights.
+
+* https://www.deviantart.com/dustycrosley/art/Cyber-Punk-2100-745844433
+* https://www.deviantart.com/syntetyc/art/Totoro-s-forest-293295631
+* https://www.deviantart.com/ninerio/art/Cyberpunk-Rooftop-899681876
