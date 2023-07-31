@@ -11,3 +11,7 @@ Upload to printer via octoprint (hackerpass needed) or load from USB
 
 
 Other info: 
+We have some filament available atm. 
+
+
+How to swap filament: 
