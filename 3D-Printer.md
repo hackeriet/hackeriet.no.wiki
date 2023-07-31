@@ -1,6 +1,8 @@
-Hackeriet har en Prusa MK3S+ printer. 
+Hackeriet have a Prusa MK3S+ printer available for members to print. 
 
-Hvordan komme igang: 
+Get started: 
+Run a slicing software, ie PrusaSlicer. 
+Export model to STL 
+Upload to printer wia octoprint (hackerpass needed) or load from USB 
 
-
-Mer info: 
+Other info: 
