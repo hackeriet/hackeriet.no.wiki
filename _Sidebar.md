@@ -10,6 +10,7 @@
 - [Parking](parking)
 # For Members
 - [Waste Disposal](Waste-Disposal)
+- [3D Printer](3D-Printer)
 # Infrastructure
 - [Server Room](Nettlaug)
 - [Doors and Access](door)
