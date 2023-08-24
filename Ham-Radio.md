@@ -12,8 +12,8 @@ We are looking at establishing a study group of sorts sometime during 2023 for f
 
 
 ## The local Radio shack
-We are building out our shack, come hang out, build, listen and transmit. 
+We are building out our shack, come hang out, build, listen and transmit.
+ 
 The shack computer (haxshacks) is connected to an RTL SDR. 
-
 
 Available antennas at hackeriet include a HF and a UHF/VHF on the roof. 
