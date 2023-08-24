@@ -11,4 +11,7 @@ We are looking at establishing a study group of sorts sometime during 2023 for f
 * widrone 
 
 We are building out our shack, come hang out, build, listen and transmit. 
-We have a HF 40(?) meter antenna, we got a UHF/VHF antenna, there is SDRs and more! 
+The shack computer (haxshacks) is connected to an RTL SDR. 
+
+
+Available antennas at hackeriet include a HF and a UHF/VHF on the roof. 
