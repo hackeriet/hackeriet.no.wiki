@@ -5,6 +5,7 @@
 - [Presentations and Workshops](Call-for-presentations-and-workshops)
 - [Financial and Hardware Donations](Donations)
 - [Code of Conduct](Code-of-Conduct)
+- [Ham Radio](Ham-Radio)
 # For Visitors
 - [Nearby Restaurants and Shops](Food)
 - [Parking](parking)
@@ -15,7 +16,6 @@
 - [Server Room](Nettlaug)
 - [Doors and Access](door)
 - [IP Plan](IP-plan)
-- [Ham radio](Ham-Radio)
 # Emergencies
 - [Contact list](Contactlist-when-downtime)
 # Other
