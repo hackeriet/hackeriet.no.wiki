@@ -15,6 +15,7 @@
 - [Server Room](Nettlaug)
 - [Doors and Access](door)
 - [IP Plan](IP-plan)
+- [Hamradio](Ham-Radio)
 # Emergencies
 - [Contact list](Contactlist-when-downtime)
 # Other
