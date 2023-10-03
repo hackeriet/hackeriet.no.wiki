@@ -62,8 +62,8 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.195 | 2a02:ed06::1000 | mynt.hackeriet.no (zulu, lasse) |
 | 185.35.202.196 | 2a02:ed06::196 | fr30n.hackeriet.no |
 | 185.35.202.197 | 2a02:ed06::197 | nux.hackeriet.no ("nixops":https://github.com/hackeriet/nixops) |
-| 185.35.202.199 | ... | mulder vm (atluxity)|
-| 185.35.202.200 | ... | borrowed by ingress.haus.tla.wtf (kfh) |
+| 185.35.202.199 | ... | mulder vm (atluxity) ? no ping ? |
+| 185.35.202.200 | ... | borrowed by ingress.haus.tla.wtf (kfh) ? no ping ? |
 | 185.35.202.201 | 2a02:ed06::201 | bane.hackeriet.no (atluxity) |
 | 185.35.202.202 | 2a02:ed06::202 | blade.hackeriet.no |
 | 185.35.202.203 | 2a02:ed06::203 | host006.hackeriet.no (capitol) |
@@ -74,26 +74,26 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.208 | 2a02:ed06::208 | foo.hackeriet.no (sjn) |
 | 185.35.202.209 | 2a02:ed06::209 | jakkn2.hackeriet.no (capitol) |
 | 185.35.202.210 | 2a02:ed06::210 | mas (lasse) |
-| 185.35.202.211 | 2a02:ed06::211 | ? |
+| 185.35.202.211 | 2a02:ed06::211 | ? no ping ? |
 | 185.35.202.212 | 2a02:ed06::212 | nat64.hackeriet.no (capitol) *IP COLLISION* |
-| 185.35.202.213 | - | alex-priv.hackeriet.no (capitol) |
+| 185.35.202.213 | - | alex-priv.hackeriet.no (capitol) ? no ping ? |
 | 185.35.202.214 | 2a02:ed06::214 2a02:ed06::f00b:39ff:fec5:9585 2a02:ed06::f00b:39ff:fec5:9586  | login.hackeriet.no (bezaban) |
-| 185.35.202.215 | 2a02:ed06::215 og 2a02:ed06:beef:beef::1 | vpn.hackeriet.no (head) |
-| 185.35.202.216 | 2a02:ed06::216 | mail.hackeriet.no (capitol) |
+| 185.35.202.215 | 2a02:ed06::215 og 2a02:ed06:beef:beef::1 | vpn.hackeriet.no (head) ? no ping ? |
+| 185.35.202.216 | 2a02:ed06::216 | mail.hackeriet.no (capitol) ? no ping ? |
 | 185.35.202.217 | 2a02:ed06::217 | pris.hackeriet.no (fnords) [probably stolen for jayne.tla.wtf (kfh)]|
 | 182.35.202.218 | 2a02:ed06::218 | chat.hackeriet.no ("nixops":https://github.com/hackeriet/nixops) |
-| 185.35.202.219 | 2a02:ed06::119  2a02:ed06::4b6f:f144:35db:7605| saturn.hackeriet.no (bezaban) |
+| 185.35.202.219 | 2a02:ed06::119  2a02:ed06::4b6f:f144:35db:7605| saturn.hackeriet.no (bezaban) ? no ping ? |
 | 185.35.202.220 | 2a02:ed06::202 | isbit.hackeriet.no (nixops) |
-| 185.35.202.221 | 2a02:ed06::221 | tor-node001.hackeriet.no |
+| 185.35.202.221 | 2a02:ed06::221 | tor-node001.hackeriet.no ? no ping ?|
 | 185.35.202.222 | 2a02:ed06::222 | tor-node002.hackeriet.no |
 | 185.35.202.223 | 2a02:ed06::223 | voq.hackeriet.no (sgo) |
 | 185.35.202.224 | 2a02:ed06::224 | matrix.hackeriet.no (krav) |
 | 185.35.202.225 | 2a02:ed06::225 | forum.hausmania.org |
 | 185.35.202.226 | 2a02:ed06::b1ac:b10c | (rediger.)hausmania.org |
-| 185.35.202.227 | 2a02:ed06::227 | nix.hackeriet.no (krav) |
-| 185.35.202.228 |  | wificontroller.hackeriet.no (hackeriet/lasse) |
-| 185.35.202.229 | 2a02:ed06::bee5:4:5a1e | loki.heplaphon.com (heplaphon)|
-| 185.35.202.230 |  - | fuck you who stole my ip (head) |
+| 185.35.202.227 | 2a02:ed06::227 | nix.hackeriet.no (krav) ? no ping ? |
+| 185.35.202.228 |  | wificontroller.hackeriet.no (hackeriet/lasse) ? no ping ? |
+| 185.35.202.229 | 2a02:ed06::bee5:4:5a1e | loki.heplaphon.com (heplaphon) |
+| 185.35.202.230 |  - | fuck you who stole my ip (head) ? no ping ? |
 | 185.35.202.231 - 185.35.202.233 | | DHCP-scope for installation |
 | 185.35.202.234 | 2a02:ed06::234 | unicorn.hackeriet.no (sgo) |
 | 185.35.202.235 | 2a02:ed06::235 | pizza.hackeriet.no (vpn) |
@@ -101,15 +101,18 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.237 | 2a02:ed06::237 | fw.tla.wtf (kfh) |
 | 185.35.202.238 | no ipv6 | hausmania ext |
 | 185.35.202.239 | no ipv6 | customer V behind gi0/41 on pit-sw |
-| 185.35.202.240/28 (.240-.254) | | <strike>VPN/NAT-scope (RESERVED)</strike> |
+| 185.35.202.240/28 (.240-.254) | | <strike>VPN/NAT-scope (RESERVED)</strike> ? no ping ? |
+| 185.35.202.241 | 2a02:ed06::241 | ??? |
 | 185.35.202.242 | 2a02:ed06::242 | neo.hackeriet.no (sshow) |
-| 185.35.202.243 | 2a02:ed06::243 | fw-nerox.hackeriet.no (nerox) |
-| 185.35.202.244 | 2a02:ed06::244 | pepperoni.hackeriet.no (ducky) |
+| 185.35.202.243 | 2a02:ed06::243 | fw-nerox.hackeriet.no (nerox) ? no ping ? |
+| 185.35.202.244 | 2a02:ed06::244 | pepperoni.hackeriet.no (ducky) ? no ping ? |
 | 185.35.202.245 | 2a02:ed06::245 | planar.hackeriet.no (head) |
-| 185.35.202.246 | 2a02:ed06::246 | UNKNOWN Device! `130 a0ce.c8db.16fd DYNAMIC Gi0/25` |
+| 185.35.202.246 | 2a02:ed06::246 | UNKNOWN Device! `130 a0ce.c8db.16fd DYNAMIC Gi0/25` ? no ping ? |
 | 185.35.202.247 | 2a02:ed06::247 | utedo.lekvam.no (torvald) |
 | 185.35.202.248 | 2a02:ed06::248 | atl.hackeriet.no (wayphinder) |
+| 185.35.202.249 | 2a02:ed06::249 | ? no ping ? |
 | 185.35.202.250 | 2a02:ed06::250 | h.widr.one (widrone) |
+| 185.35.202.251 | 2a02:ed06::251 | ? no ping ? |
 | 185.35.202.252 | 2a02:ed06::252 | aleksei.hackeriet.no (aleksei) |
 | 185.35.202.253 | 2a02:ed06::253 | bergh.hackeriet.no (bergh) |
 | 185.35.202.254 |  2a02:ed06::254 | m00n.hackeriet.no (new nat gw) |
