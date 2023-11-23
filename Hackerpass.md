@@ -7,7 +7,7 @@ The name _hackerpass_ is something someone chose at one time to separate from _p
 
 # Getting started
 
-You'll need a GPG key for this. Send your public key to someone who already has access to follow "Adding a new user" below.
+You'll need a GPG key for this. Send your public key to someone who already has access to follow "Adding a new user" below. You also need to be a member of hackeriet org in github for this next part to succeed. 
 
 First install [pass](https://www.passwordstore.org), then clone this repository into ~/.hackeriet_pass:
 
