@@ -21,7 +21,7 @@ As early as in 2005, Hausmania did not have a functioning network. Some guys had
 
 h3. A "free internet cafe"
 
-https://web.archive.org/web/20060106000859/http://www.humla.info/
+"Humla website in 2006 (Archived)":https://web.archive.org/web/20060106000859/http://www.humla.info/
 
 From 2005 to 2006, Humla was the internet cafe of Hausmania, and had regular opening times every day from 18 to 22. Members of the organization committed to keep the place open every day, shifts of 2 volunteers for every day of the week. Saturdays were a collective meeting day. Limited number of pcs running Debian desktops (Woody) were kept in shape and offered for free for browsing the internet. All of these machines were assembled from computers found in the trash. A printer, coffee, and non alcoholic beverages were sold to the people visiting the space ( mainly hausmanians ). A internet Humla radio ( 24/7 mp3 streaming using darkice / icecast ) was kept online.
 
