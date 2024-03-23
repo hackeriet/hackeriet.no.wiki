@@ -1,3 +1,8 @@
+## 🚨 🚧 This page has been moved to  🚧 🚨
+
+Go to https://wiki.hackeriet.no/doku.php?id=venue:restaurants-and-shops
+
+> Original page below
 
 Hackers need to eat.
 
