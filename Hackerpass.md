@@ -1,3 +1,7 @@
+## 🚨 🚧 This page has been moved 🚧 🚨
+
+Go to https://wiki.hackeriet.no/infra:hackerpass
+
 pass is the secret sharing infra we use at hackeriet. It's low effort, and every write becomes a commit. Since _hackerpass_ is on a [private repo](https://github.com/hackeriet/pass/), the README.md file from that repo is pasted below so others can benefit from the docs.
 
 The name _hackerpass_ is something someone chose at one time to separate from _pass_. Feel free to name your own non-hackeriet shared pass repo _pinkfluffyunicornpass_ or something to avoid confusion. :unicorn: 
