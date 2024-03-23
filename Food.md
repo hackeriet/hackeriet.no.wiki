@@ -1,4 +1,4 @@
-## 🚨 🚧 This page has been moved to  🚧 🚨
+## 🚨 🚧 This page has been moved 🚧 🚨
 
 Go to https://wiki.hackeriet.no/doku.php?id=venue:restaurants-and-shops
 
