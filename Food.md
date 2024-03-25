@@ -1,6 +1,6 @@
 ## 🚨 🚧 This page has been moved 🚧 🚨
 
-Go to https://wiki.hackeriet.no/doku.php?id=venue:restaurants-and-shops
+Go to https://wiki.hackeriet.no/venue/restaurants-and-shops
 
 > Original page below
 
