@@ -52,6 +52,7 @@ This network is used for management of infrastructure like switches, routers and
 | 10.0.23.101 | no | backbone-2 | Brocade TurboIron 24X  | server rack 2 |
 | 10.0.23.103 | no | racktoo | Brocade FCX  | server rack 2 main switch|
 | 10.0.23.105 | ? | sw-table | EdgeSwitch 5XP | on the table | 
+| 10.0.23.106 | ? | sw-cheese | Cisco 6504 | server rack big switch for phones | 
 
 h3. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | pit-sw |
 
