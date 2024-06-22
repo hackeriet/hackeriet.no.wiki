@@ -41,18 +41,18 @@ This network is used for management of infrastructure like switches, routers and
 | 10.0.23.8 | ? | haus-3etg-sw | third floor by door to room 1309. (not in place yet) |
 | 10.0.23.9 | no | haus-musikk-sw | (J8164A) hallway outside https://hackeriet.no/hausrom/2102.html , between musikk and hvite brakker. |
 | 10.0.23.10 | no | haus-2etg-sw | (Procurve 2626 / J4900B) Outside https://hackeriet.no/hausrom/1209.html 2nd floor, outside Mons' room/capoeira room  |
-| 10.0.23.11 | no | hack-tor1-sw | admin / adminpw. at top of rack one, brocade fcx648 | DEAD/OBSOLETE
+| 10.0.23.11 | no | hack-tor1-sw | admin / adminpw. at top of rack one, brocade fcx648 | DEAD/OBSOLETE |
 | 10.0.23.12 | ? | unconfigured. apc power distribution unit. admin / hackeriet mgmt pw. |
 | 10.0.23.13 | ? | hackeriet-ap1. (tidl. humla1130ap\-1) | admin / hackeriet mgmt pw. |
 | 10.0.23.14 | no | pit-sw | Cisco 3560E nettlaug / hackeriet mgmt pw. |
-| 10.0.23.15 | no | brocade-sw | testsvitsj | DEAD/OBSOLETE
-| 10.0.23.16 | no | hole-sw (lo0) | Cisco 3560 | server rack | DEAD/OBSOLETE
-| 10.0.23.17 | no | hack-tor2-sw | HP 1810-24G  | server rack 2 | DEAD/OBSOLETE
+| 10.0.23.15 | no | brocade-sw | testsvitsj | DEAD/OBSOLETE |
+| 10.0.23.16 | no | hole-sw (lo0) | Cisco 3560 | server rack | DEAD/OBSOLETE |
+| 10.0.23.17 | no | hack-tor2-sw | HP 1810-24G  | server rack 2 | DEAD/OBSOLETE |
 | 10.0.23.100 | no | backbone-1 | Brocade TurboIron 24X  | server rack 1 |
 | 10.0.23.101 | no | backbone-2 | Brocade TurboIron 24X  | server rack 2 |
-| 10.0.23.103 | no | racktoo | Brocade FCX  | server rack 2 main switch|
-| 10.0.23.105 | ? | sw-table | EdgeSwitch 5XP | on the table | 
-| 10.0.23.106 | ? | sw-cheese | Cisco 6504 | server rack big switch for phones | 
+| 10.0.23.103 | no | racktoo | Brocade FCX  | server rack 2 main switch |
+| 10.0.23.105 | ? | sw-table | EdgeSwitch 5XP | on the table |
+| 10.0.23.106 | ? | sw-cheese | Cisco Catalyst 6504 | server rack big switch for phones |
 
 h3. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | pit-sw |
 
