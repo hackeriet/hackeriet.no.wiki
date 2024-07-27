@@ -16,3 +16,5 @@ App not working? Workaround; Rawdogging the database
 1. $ psql -d hackerhula
 1. $ hackerhula=# SELECT card_number FROM member_member where handle = 'xorgic';
 1. hackerhula=# UPDATE member_member SET card_number = '0x279b6eac016e9b' WHERE handle = 'xorgic';
+
+Doord updates list of cards every 15 min
