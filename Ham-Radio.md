@@ -12,7 +12,7 @@ Hackeriet has the following ham members:
 
 [OpenWebRX+](https://github.com/luarvique/openwebrx) server is available at https://sdr.cracklab.net/
 
-<img src="https://github.com/user-attachments/assets/a3c23a05-096b-452a-bb91-e31912b14484" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/d7cc9030-7649-4551-8102-5322470d7e4f" width=70% height=70%>
 
 ## wannabe Hams
 We are looking at establishing a study group of sorts sometime during 2023 for folks interested in maybe becoming a ham, add yourself to the list:
