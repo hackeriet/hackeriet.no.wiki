@@ -25,3 +25,6 @@ We are building out our shack, come hang out, build, listen and transmit.
 The shack computer (haxshacks) is connected to an RTL SDR. 
 
 Available antennas at hackeriet include a HF and a UHF/VHF on the roof. 
+
+<img src="https://github.com/user-attachments/assets/f57158a8-b108-47dc-a7f4-12348fcd3be9" width=45% height=45%>
+<img src="https://github.com/user-attachments/assets/a923d94f-ce94-4aeb-828f-0c245792ccb8" width=45% height=45%>
