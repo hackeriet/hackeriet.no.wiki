@@ -14,3 +14,4 @@ Process:
  - stigo: 286 💾
  - kfh: 1k
  - atluxity: 1k
+ - mamikk: 386
