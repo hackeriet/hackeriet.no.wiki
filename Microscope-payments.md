@@ -17,3 +17,4 @@ Process:
  - mamikk: 386
  - ducky: 250
  - urd: 730
+ - wayphinder: 512
