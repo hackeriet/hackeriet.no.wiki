@@ -16,3 +16,4 @@ Process:
  - atluxity: 1k
  - mamikk: 386
  - ducky: 250
+ - urd: 730
