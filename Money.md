@@ -1,3 +1,9 @@
+## 🚨 🚧 This page has been moved 🚧 🚨
+
+Go to https://wiki.hackeriet.no/money
+
+> Old page below for archival purposes
+
 # Money
 
 Hackeriets kontoer for innskudd.
