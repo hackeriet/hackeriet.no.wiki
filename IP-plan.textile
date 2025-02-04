@@ -103,7 +103,7 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.237 | 2a02:ed06::237 | fw.tla.wtf (kfh) |
 | 185.35.202.238 | no ipv6 | hausmania ext |
 | 185.35.202.239 | no ipv6 | customer V behind gi0/41 on pit-sw |
-| 185.35.202.240 | 2a02:ed06::240 | m.hackeriet.no (millie) |
+| 185.35.202.240 | 2a02:ed06::240 | ingress.hackeriet.no (nginx ingress, setup by kfh) |
 | 185.35.202.241 | 2a02:ed06::241 | ??? PING ??? |
 | 185.35.202.242 | 2a02:ed06::242 | gollum.hackeriet.no (laat) |
 | 185.35.202.243 | 2a02:ed06::243 | Foxboron |
@@ -118,6 +118,8 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 | 185.35.202.252 | 2a02:ed06::252 | aleksei.hackeriet.no (aleksei) |
 | 185.35.202.253 | 2a02:ed06::253 | bergh.hackeriet.no (bergh) |
 | 185.35.202.254 |  2a02:ed06::254 | m00n.hackeriet.no (new nat gw) |
+| <td colspan=3> ~ IPv6 only (2a02:ed06::500+) ~ </td> |
+| ~ |  2a02:ed06::501 | apps-01.hackeriet.no (docker apps host, setup by kfh) |
 
 h3. vlan150 | 10.0.150.0/24 | 2a02:ed06:150:/64 | int,kubernetes | pit-sw |
 
