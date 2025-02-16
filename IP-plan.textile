@@ -159,10 +159,13 @@ Unrouted internal network, huayra
 
 h3. vlan200 | NAT64 IPv6 only | 2a02:ed06:212::/96 | nat64,hackeriet | routed at babel.hackeriet.no |
 
+h3. 👉 "VLAN 200 in Netbox":https://ip.hackeriet.no/ipam/vlans/14/
 
 babel.hackeriet.no runs a NAT64 and DNS64 service. Clients on this vlan needing IPv4 get NAT64 access, and IPv6 access is routed normally by babel.
 
 h3. vlan230 | 10.0.230.0/24 | 2a02:ed06:230:/64 | mgmt,hackeriet | pit-sw |
+
+h3. 👉 "VLAN 230 in Netbox":https://ip.hackeriet.no/ipam/vlans/15/
 
 | 10.0.230.10 | - | hackeriet-pdu - the HP PDU in rack one
 
