@@ -1,6 +1,8 @@
 h1. 🚨 No longer in use 🚨
 
-h2. Do not make more changes to this page. Use Netbox instead! -> "https://ip.hackeriet.no":https://ip.hackeriet.no
+h2. Do not make more changes to this page.
+
+h2. Use Netbox instead! -> "https://ip.hackeriet.no":https://ip.hackeriet.no
 
 Log into Netbox with Github, and you'll be able to make changes there.
 
