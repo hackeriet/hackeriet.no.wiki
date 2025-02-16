@@ -1,10 +1,24 @@
+h1. 🚨 No longer in use 🚨
+
+Do not make more changes to this page. Use Netbox instead! -> https://ip.hackeriet.no
+
+Log into Netbox with Github, and you'll be able to make changes there.
+
+See links directly to the different VLANs in original text.
+
+***
+
 This is the authoritative list of how/what is using the IPv4-adresses we routed to us. 
 
 h3. vlan2 | 10.10.2.1/24 | no ipv6 | hausmania,adm | BROKEN, no router! |
 
+h3. 👉 "VLAN 2 in Netbox":https://ip.hackeriet.no/ipam/vlans/5/
+
 Previously called "kontor", repurposed for anything official/non-tenant business of Hausmania.
 
 h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | moon |
+
+h3. 👉 "VLAN 3 in Netbox":https://ip.hackeriet.no/ipam/vlans/6/
 
 | 10.10.3.10 | no ipv6 | johan.hackeriet.no | canon printer |
 | 10.10.3.11 | no ipv6 | ottman.hackeriet.no | xerox phaser printer |
@@ -20,9 +34,13 @@ h3. vlan3 | 10.10.3.1/24 | 2a02:ed06:3::1/64 | wired,hackeriet | moon |
 
 h3. vlan10 | 10.10.10.1/24 | 2a02:ed06:10::1/64 | hausmania,tenants | moon |
 
+h3. 👉 "VLAN 10 in Netbox":https://ip.hackeriet.no/ipam/vlans/7/
+
 The wired network used by Hausmania tenants. Sometimes available over Wifi as well.
 
 h3. vlan20 | 10.0.20.1/24 | 2a02:ed06:20::1/64 | hausmania,infra | pit-sw |
+
+h3. 👉 "VLAN 20 in Netbox":https://ip.hackeriet.no/ipam/vlans/8/
 
 VLAN for units tied to the building itself. (doors, access points, related infrastructure)
 
@@ -32,6 +50,8 @@ VLAN for units tied to the building itself. (doors, access points, related infra
 DHCPv4 running on pit-sw handing out 10.0.20.50-254. (configured, but untested per 2017-10-14)
 
 h3. vlan23 | 10.0.23.1/24 | 2a02:ed06:23::1/64 | mgmt | pit-sw |
+
+h3. 👉 "VLAN 23 in Netbox":https://ip.hackeriet.no/ipam/vlans/9/
 
 This network is used for management of infrastructure like switches, routers and similar. No bmc/ipmi hosts, those live on vlan 230 below.
 
@@ -56,9 +76,13 @@ This network is used for management of infrastructure like switches, routers and
 
 h3. vlan25 | 10.0.25.0/24 | 2a02:ed06:25::1/64 | wlan,public,haus | pit-sw |
 
+h3. 👉 "VLAN 25 in Netbox":https://ip.hackeriet.no/ipam/vlans/10/
+
 Not in use. No IPv4 NAT anywhere.
 
 h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
+
+h3. 👉 "VLAN 130 in Netbox":https://ip.hackeriet.no/ipam/vlans/12/
 
 | 185.35.202.194 | 2a02:ed06::194 | adrianf (guleadrian) |
 | 185.35.202.195 | eui64 | pat (lasse) |
@@ -123,13 +147,18 @@ h3. vlan130 | 185.35.202.192/26 | 2a02:ed06::/64 | srv,hackeriet | pit-sw |
 
 h3. vlan150 | 10.0.150.0/24 | 2a02:ed06:150:/64 | int,kubernetes | pit-sw |
 
+h3. 👉 "VLAN 150 in Netbox":https://ip.hackeriet.no/ipam/vlans/13/
+
 Unrouted internal network for Kubernetes. DHCP server on pit-sw.
 
 h3. vlan111 | 10.0.1.0/24 |  | int,chia | backbone-2 |
 
+h3. 👉 "VLAN 111 in Netbox":https://ip.hackeriet.no/ipam/vlans/11/
+
 Unrouted internal network, huayra
 
 h3. vlan200 | NAT64 IPv6 only | 2a02:ed06:212::/96 | nat64,hackeriet | routed at babel.hackeriet.no |
+
 
 babel.hackeriet.no runs a NAT64 and DNS64 service. Clients on this vlan needing IPv4 get NAT64 access, and IPv6 access is routed normally by babel.
 
